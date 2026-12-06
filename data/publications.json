@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:20:30.099Z",
-  "totalPublications": 493,
+  "generatedAt": "2026-12-06T23:58:23.528Z",
+  "totalPublications": 484,
   "sourceCount": 34,
   "successfulSources": 34,
   "warningSources": 0,
@@ -25,12 +25,12 @@
       "institution": "European Central Bank",
       "region": "EU",
       "status": "success",
-      "parserMode": "rss-parser",
-      "itemCount": 15,
+      "parserMode": "rss",
+      "itemCount": 0,
       "url": "https://www.ecb.europa.eu/rss/pub.html",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "message": "Parsed successfully."
+      "message": "Official source page is available. No clean dated items were extracted today, so the source page is shown as a direct link."
     },
     {
       "id": "ecb-governing-council-statements",
@@ -338,7 +338,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "rss-parser",
-      "itemCount": 10,
+      "itemCount": 15,
       "url": "https://www.ecb.europa.eu/rss/wppub.html",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
@@ -456,7 +456,7 @@
     },
     {
       "topic": "Basel / BCBS",
-      "count": 135
+      "count": 134
     },
     {
       "topic": "Governance",
@@ -468,7 +468,7 @@
     },
     {
       "topic": "AML / Financial Crime",
-      "count": 39
+      "count": 38
     },
     {
       "topic": "Climate / ESG",
@@ -492,7 +492,7 @@
     },
     {
       "topic": "DORA / Operational Resilience",
-      "count": 20
+      "count": 19
     },
     {
       "topic": "Stress Testing",
@@ -500,7 +500,7 @@
     },
     {
       "topic": "AI",
-      "count": 17
+      "count": 14
     },
     {
       "topic": "Liquidity",
@@ -530,7 +530,7 @@
     },
     {
       "topic": "Basel / BCBS",
-      "count": 135
+      "count": 134
     },
     {
       "topic": "Governance",
@@ -542,7 +542,7 @@
     },
     {
       "topic": "AML / Financial Crime",
-      "count": 39
+      "count": 38
     },
     {
       "topic": "Climate / ESG",
@@ -566,7 +566,7 @@
     },
     {
       "topic": "DORA / Operational Resilience",
-      "count": 20
+      "count": 19
     },
     {
       "topic": "Stress Testing",
@@ -574,7 +574,7 @@
     },
     {
       "topic": "AI",
-      "count": 17
+      "count": 14
     },
     {
       "topic": "Liquidity",
@@ -687,10 +687,6 @@
       "count": 10
     },
     {
-      "keyword": "artificial intelligence",
-      "count": 9
-    },
-    {
       "keyword": "crypto",
       "count": 9
     },
@@ -700,7 +696,7 @@
     },
     {
       "keyword": "fraud",
-      "count": 9
+      "count": 8
     },
     {
       "keyword": "supervisory reporting",
@@ -713,6 +709,10 @@
     {
       "keyword": "resolution",
       "count": 7
+    },
+    {
+      "keyword": "artificial intelligence",
+      "count": 6
     },
     {
       "keyword": "cyber resilience",
@@ -755,10 +755,6 @@
       "count": 6
     },
     {
-      "keyword": "ai models",
-      "count": 5
-    },
-    {
       "keyword": "nature related",
       "count": 5
     },
@@ -772,6 +768,10 @@
     },
     {
       "keyword": "accountability",
+      "count": 4
+    },
+    {
+      "keyword": "ai models",
       "count": 4
     },
     {
@@ -823,10 +823,6 @@
       "count": 3
     },
     {
-      "keyword": "cybersecurity",
-      "count": 3
-    },
-    {
       "keyword": "ifrs 9",
       "count": 3
     },
@@ -871,6 +867,10 @@
       "count": 2
     },
     {
+      "keyword": "cybersecurity",
+      "count": 2
+    },
+    {
       "keyword": "disclosure requirements",
       "count": 2
     },
@@ -911,18 +911,18 @@
       "count": 2
     },
     {
-      "keyword": "securitisation",
+      "keyword": "settlement",
       "count": 2
     },
     {
-      "keyword": "settlement",
+      "keyword": "stablecoin",
       "count": 2
     }
   ],
   "regionSummary": [
     {
       "region": "EU",
-      "count": 277
+      "count": 268
     },
     {
       "region": "UK",
@@ -948,7 +948,7 @@
     },
     {
       "institution": "European Central Bank",
-      "count": 85
+      "count": 76
     },
     {
       "institution": "European Banking Authority",
@@ -2253,14 +2253,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "492448de16f4dda1",
+      "id": "fccc2932a8581d87",
       "title": "A multivariate scenario simulator",
       "summary": "Stress scenarios must be empirically disciplined, severe enough to matter and scalable to large panels. Existing tools rarely deliver all three. We introduce the Multivariate Scenario Simulator (MSS), a nonparametric framework that resamples entire residual vectors from their empirical joint distribution. Each draw keeps a historical date intact, so the joint behaviour of all variables, asymmetric tails included, carries over without estimating a single dependence parameter. To condition on a stress narrative, we tilt the probabilities of drawing each historical date so that a few trigger variables reach their stress levels.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3314~d53b357635.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -2273,9 +2273,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3314~d53b357635.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "986b8396a4154e76",
@@ -2503,14 +2503,14 @@
       "updateTypeDetail": "Speech / interview / blog"
     },
     {
-      "id": "23301d6e9414f04c",
+      "id": "627ebd5a07085a56",
       "title": "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
       "summary": "This paper merges two large literatures in macroeconomics, Synthetic Control Method (SCM) and Dynamic Stochastic General Equilibrium (DSGE) models, into a single framework. SCM effectively estimates causal treatment effects but lacks insights into underlying economic mechanisms, and it does not offer a framework for policy analysis: its estimated effect is a reduced-form object that shifts with the policy regime, leaving it exposed to the Lucas critique.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -2535,9 +2535,9 @@
         }
       ],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "61ae984ee132baff",
@@ -3282,31 +3282,6 @@
       "updateTypeDetail": "News / announcement"
     },
     {
-      "id": "0f1a511c4ac76658",
-      "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//pub/pdf/other/ecb.introproposalTRM2026.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-24T14:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/other/ecb.introproposalTRM2026.en.pdf"
-      ],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//pub/pdf/other/ecb.introproposalTRM2026.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "0bd6bf5cf4bf1136",
       "title": "Looking beyond the baseline: how scenario synthesis helps assess risks",
       "summary": "",
@@ -3467,14 +3442,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "1e6f1eb18c99982d",
+      "id": "15c44e86763258a9",
       "title": "The geography of financial frictions",
       "summary": "This paper studies the aggregate implications of the geography of financial frictions faced by firms in Europe. Using proprietary data from the European Central Bank’s Survey on the Access to Finance of Enterprises, we document substantial regional heterogeneity in the access to external finance, which is persistent over time and matters for monetary policy: high-friction countries are less responsive to monetary shocks. We formalize these findings in a tractable New Keynesian model of a monetary union with 22 countries that are heterogeneous in financial frictions (loan recovery rate), productivity, and size.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -3487,9 +3462,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "2bb51e67a07c158c",
@@ -4085,43 +4060,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "509bf10d95dc13b4",
-      "title": "Transatlantic securitisation gap revisited: comparing EU and US securitisation architectures",
-      "summary": "This paper revisits the transatlantic gap in securitisation issuance. In comparing the securitisation frameworks in the European Union (EU) and United States, we adopt a granular approach, distinguishing between instrument types and considering the broader funding and risk transfer frameworks in which securitisation operates. We conclude that the apparent gap in terms of scale stems from methodological and structural differences in how securitisation is defined and measured across jurisdictions, rather than from a structurally weaker or less developed EU securitisation market.",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op403.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-19T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op403.en.pdf"
-      ],
-      "topics": [
-        "Basel / BCBS"
-      ],
-      "matchedKeywords": [
-        "securitisation"
-      ],
-      "topicMatches": [
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "securitisation"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op403.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "d3b954417f9ee60c",
       "title": "ECB keeps capital requirements broadly stable for 2027, focuses its priorities on banks’ financial and operational resilience",
       "summary": "",
@@ -4372,96 +4310,6 @@
       "updateTypeDetail": "Consultation / discussion paper"
     },
     {
-      "id": "6fe7444645822ddc",
-      "title": "Financial stability implications of AI adoption in the financial industry and the real economy",
-      "summary": "The rapid adoption of artificial intelligence (AI) is reshaping the financial industry as well as the broader economy, creating both opportunities and risks. Banks and asset managers, which represent key channels of financial intermediation in the euro area, are increasingly using AI for tasks such as credit scoring, fraud detection and portfolio management. While AI adoption can support innovation and enhance operational efficiency, it may also introduce new risks and amplify existing vulnerabilities, including a reliance on a small number of technology providers that creates concentration and third-party dependencies across the financial system.",
-      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-18T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "AI",
-        "AML / Financial Crime"
-      ],
-      "matchedKeywords": [
-        "artificial intelligence",
-        "fraud"
-      ],
-      "topicMatches": [
-        {
-          "id": "ai",
-          "label": "AI",
-          "keywords": [
-            "artificial intelligence"
-          ]
-        },
-        {
-          "id": "aml-financial-crime",
-          "label": "AML / Financial Crime",
-          "keywords": [
-            "fraud"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "26a070c8fcaf8934",
-      "title": "Financial Stability Review, November 2026",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-18T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "8e30984711c39d4e",
-      "title": "Financial stability risks from large IPOs, equity issuance and passive investing",
-      "summary": "A new wave of equity issuance, concentrated in AI-related sectors, has brought public equity financing back to the forefront of capital markets. SpaceX’s record initial public offering (IPO) has led the way, with OpenAI and Anthropic planning to follow. This special feature assesses the financial stability implications of large IPOs and equity issuance in general, as well as how these interact with the trend towards passive investing. Primary equity financing supports financial stability by absorbing losses and limiting leverage at the firm level, but aggregate equity issuance is highly cyclical and strongly influenced by investor sentiment.",
-      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_03~46e116aeb8.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-18T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_03~46e116aeb8.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "c8f2f897145df4ff",
       "title": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
       "summary": "The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
@@ -4520,14 +4368,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "5bd5d044f0a226a8",
+      "id": "0c95e3f9aef8b851",
       "title": "Monetary policy, segmented capital markets and innovation",
       "summary": "We identify a novel mechanism linking monetary policy, innovation, and capital-market segmentation. When capital markets are imperfectly integrated, contractionary monetary policy tightens the financing constraints of externally financed firms, amplifying the decline in innovation induced by tighter financial conditions; monetary easing operates in reverse. Using granular euro-area firm-level data on balance sheets and patenting, matched with bank-level and credit-registry information, we show that monetary policy affects innovation through financing constraints. The effects are strongest for firms with high intangible intensity and for firms operating in AI-related sectors.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -4540,9 +4388,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "8f2b751b51737892",
@@ -4969,54 +4817,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "0d09c22d2598dd1b",
-      "title": "Decoding the cyber-AI nexus",
-      "summary": "The rapid evolution of artificial intelligence (AI) is reshaping the cyber threat landscape, with significant implications for financial stability in the euro area. This special feature explores the complex interplay between AI and cybersecurity, highlighting how advanced AI models are enabling attackers and defenders alike to enhance their capabilities. Highly capable and agentic AI systems are increasing the scale, speed and sophistication of attacks while also introducing new vulnerabilities. These include AI models themselves being exposed to novel types of attack and AI agents failing to act as their human operators intend.",
-      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-16T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "AI",
-        "DORA / Operational Resilience"
-      ],
-      "matchedKeywords": [
-        "artificial intelligence",
-        "ai systems",
-        "ai models",
-        "cybersecurity"
-      ],
-      "topicMatches": [
-        {
-          "id": "ai",
-          "label": "AI",
-          "keywords": [
-            "artificial intelligence",
-            "ai systems",
-            "ai models"
-          ]
-        },
-        {
-          "id": "dora-operational-resilience",
-          "label": "DORA / Operational Resilience",
-          "keywords": [
-            "cybersecurity"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "73abde031a2dcc46",
       "title": "EBA supports further progress on the Banking Union, including on deposit insurance",
       "summary": "The EBA supports further progress on the Banking Union, including on deposit insurance, as a key step towards a more efficient and resilient European banking system. 13 NOVEMBER 2026 ​The EBA supports the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of COP31 ​As an active member of the Network for Greening the Financial System (NGFS), the European Banking Authority (EBA) welcomes the publication of the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of the 2026 United Nations Climate Change Conference (COP31) in Antalya, Türkiye.",
@@ -5094,31 +4894,6 @@
       ],
       "updateType": "Events",
       "updateTypeDetail": "Event / conference"
-    },
-    {
-      "id": "ffb332fbe3b8af2f",
-      "title": "The impact of monetary policy on productivity",
-      "summary": "This occasional paper extends previous analyses by the WGF Expert Group on Productivity of the impact of monetary policy on productivity by exploring new interactions, particularly the influence of market power and the role of productivity in the transmission of monetary policy through the banking system. Using a consistent definition of monetary policy shocks throughout the report and several large-scale micro distribution exercises across euro area countries, our study examines the short-run procyclical effects of monetary policy shocks on productivity through investment decisions.",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-15T23:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf"
-      ],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Working Papers / Research",
-      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "376eb6600ab932d1",
@@ -5472,14 +5247,14 @@
       "updateTypeDetail": "Speech / interview / blog"
     },
     {
-      "id": "18b1bddddc224902",
+      "id": "e4fb82b634cbb395",
       "title": "The macroeconomic effects of defence spending: what impact beyond GDP?",
       "summary": "This paper estimates the macroeconomic effects of defence spending for a panel of up to 27 EU member states over 1999–2025 using Panel Local Projections. We look beyond the output multiplier that dominates the literature to trace the price implications of defence spending and the demand-side channels through which effects operate. A key methodological contribution is a country-specific order-date adjustment for capital expenditure, constructed from the SIPRI Arms Transfers Database, which shifts the estimated (unitary) peak GDP multiplier from around year one to approximately year three to four. Under this specification, the HICP inflation response is higher and occurs earlier.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3310~6ef5699d9a.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -5492,90 +5267,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3310~6ef5699d9a.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "6e6aa6b9dc8633cb",
-      "title": "Artificial intelligence and European firms: the cost of market-based financing",
-      "summary": "This box examines how exposure to artificial intelligence (AI) is reflected in the market-based financing conditions of European firms. Using a novel firm-level measure of AI exposure derived from the earnings call transcripts of STOXX Europe 600 constituents, we show that AI exposure extends beyond a narrow set of infrastructure providers and hyperscalers, encompassing a broader range of firms that adopt AI for product innovation or productivity gains. Panel regressions show that AI-exposed firms earn a robust equity return premium of around 1.",
-      "url": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-12T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "AI"
-      ],
-      "matchedKeywords": [
-        "artificial intelligence"
-      ],
-      "topicMatches": [
-        {
-          "id": "ai",
-          "label": "AI",
-          "keywords": [
-            "artificial intelligence"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "c41bcfa1d83260f5",
-      "title": "Economic Bulletin Issue 7, 2026",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/economic-bulletin/html/eb202607.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-12T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/economic-bulletin/html/eb202607.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
       "updateType": "Working Papers / Research",
       "updateTypeDetail": "Working paper / research"
-    },
-    {
-      "id": "caa0e7eff13667ec",
-      "title": "What share of public services employment is contributed by the private sector?",
-      "summary": "This box examines the composition of “public services” employment in the euro area. This sector has contributed disproportionately to aggregate employment growth in recent years. Drawing on the ECB Consumer Expectations Survey and Eurostat’s EU Labour Force Survey, we show that only around half of the 6.9 million public services jobs created since 2008 can be attributed to the public sector. Within public services, health and social work is the dominant driver, yet this is also the least “publicly provided” sub-sector.",
-      "url": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_03~efdc9cea95.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-12T09:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_03~efdc9cea95.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "b9f568088015f2bb",
@@ -21538,7 +21232,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21562,7 +21256,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21586,7 +21280,31 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
+      "pdfLinks": [],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "isSourceLandingCard": true,
+      "updateType": "Source Pages",
+      "updateTypeDetail": "Official source page"
+    },
+    {
+      "id": "96a1564f875a8ed6",
+      "title": "ECB Publications: official source page",
+      "summary": "Open the official ECB Publications source page for the latest publications, announcements and regulatory updates.",
+      "url": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "link": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "sourceId": "ecb-publications",
+      "sourceName": "ECB Publications",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21610,7 +21328,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21634,7 +21352,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21658,7 +21376,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21682,7 +21400,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21706,7 +21424,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21730,7 +21448,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21754,7 +21472,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21778,7 +21496,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21802,7 +21520,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21826,7 +21544,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-06T15:20:30.099Z",
+      "publishedAt": "2026-12-06T23:58:23.528Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21843,11 +21561,11 @@
     },
     {
       "updateType": "Rules / Standards / Guidance",
-      "count": 100
+      "count": 99
     },
     {
       "updateType": "Publications / Reports",
-      "count": 90
+      "count": 78
     },
     {
       "updateType": "News",
@@ -21859,7 +21577,7 @@
     },
     {
       "updateType": "Working Papers / Research",
-      "count": 35
+      "count": 38
     },
     {
       "updateType": "Statistics / Data",
@@ -21867,7 +21585,7 @@
     },
     {
       "updateType": "Source Pages",
-      "count": 13
+      "count": 14
     },
     {
       "updateType": "Other",
