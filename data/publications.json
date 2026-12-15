@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T20:59:54.410Z",
-  "totalPublications": 489,
+  "generatedAt": "2026-12-15T00:44:51.425Z",
+  "totalPublications": 490,
   "sourceCount": 34,
   "successfulSources": 34,
   "warningSources": 0,
@@ -338,7 +338,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "rss-parser",
-      "itemCount": 7,
+      "itemCount": 8,
       "url": "https://www.ecb.europa.eu/rss/wppub.html",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
@@ -452,19 +452,19 @@
   "topicSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 247
-    },
-    {
-      "topic": "Basel / BCBS",
-      "count": 134
+      "count": 248
     },
     {
       "topic": "Governance",
-      "count": 131
+      "count": 134
+    },
+    {
+      "topic": "Basel / BCBS",
+      "count": 132
     },
     {
       "topic": "Reporting / Disclosure",
-      "count": 51
+      "count": 47
     },
     {
       "topic": "AML / Financial Crime",
@@ -472,15 +472,15 @@
     },
     {
       "topic": "Climate / ESG",
-      "count": 33
+      "count": 31
     },
     {
       "topic": "Capital Requirements",
-      "count": 27
+      "count": 25
     },
     {
       "topic": "Crypto / Digital Assets",
-      "count": 26
+      "count": 25
     },
     {
       "topic": "Payments / Open Finance",
@@ -488,7 +488,7 @@
     },
     {
       "topic": "Credit Risk",
-      "count": 20
+      "count": 21
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -496,7 +496,7 @@
     },
     {
       "topic": "Stress Testing",
-      "count": 18
+      "count": 17
     },
     {
       "topic": "AI",
@@ -508,7 +508,7 @@
     },
     {
       "topic": "Recovery / Resolution",
-      "count": 12
+      "count": 11
     },
     {
       "topic": "Market Risk",
@@ -526,19 +526,19 @@
   "topicsSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 247
-    },
-    {
-      "topic": "Basel / BCBS",
-      "count": 134
+      "count": 248
     },
     {
       "topic": "Governance",
-      "count": 131
+      "count": 134
+    },
+    {
+      "topic": "Basel / BCBS",
+      "count": 132
     },
     {
       "topic": "Reporting / Disclosure",
-      "count": 51
+      "count": 47
     },
     {
       "topic": "AML / Financial Crime",
@@ -546,15 +546,15 @@
     },
     {
       "topic": "Climate / ESG",
-      "count": 33
+      "count": 31
     },
     {
       "topic": "Capital Requirements",
-      "count": 27
+      "count": 25
     },
     {
       "topic": "Crypto / Digital Assets",
-      "count": 26
+      "count": 25
     },
     {
       "topic": "Payments / Open Finance",
@@ -562,7 +562,7 @@
     },
     {
       "topic": "Credit Risk",
-      "count": 20
+      "count": 21
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -570,7 +570,7 @@
     },
     {
       "topic": "Stress Testing",
-      "count": 18
+      "count": 17
     },
     {
       "topic": "AI",
@@ -582,7 +582,7 @@
     },
     {
       "topic": "Recovery / Resolution",
-      "count": 12
+      "count": 11
     },
     {
       "topic": "Market Risk",
@@ -600,7 +600,7 @@
   "keywordCloud": [
     {
       "keyword": "supervision",
-      "count": 129
+      "count": 128
     },
     {
       "keyword": "banking supervision",
@@ -608,19 +608,19 @@
     },
     {
       "keyword": "supervisory",
-      "count": 104
+      "count": 103
+    },
+    {
+      "keyword": "board",
+      "count": 97
     },
     {
       "keyword": "its",
       "count": 96
     },
     {
-      "keyword": "board",
-      "count": 94
-    },
-    {
       "keyword": "reporting",
-      "count": 36
+      "count": 33
     },
     {
       "keyword": "governance",
@@ -655,12 +655,12 @@
       "count": 16
     },
     {
-      "keyword": "capital requirements",
-      "count": 15
-    },
-    {
       "keyword": "policy statement",
       "count": 14
+    },
+    {
+      "keyword": "capital requirements",
+      "count": 13
     },
     {
       "keyword": "liquidity",
@@ -672,10 +672,6 @@
     },
     {
       "keyword": "consultation paper",
-      "count": 11
-    },
-    {
-      "keyword": "disclosure",
       "count": 11
     },
     {
@@ -695,7 +691,7 @@
       "count": 10
     },
     {
-      "keyword": "resolution",
+      "keyword": "disclosure",
       "count": 9
     },
     {
@@ -703,7 +699,7 @@
       "count": 8
     },
     {
-      "keyword": "supervisory reporting",
+      "keyword": "resolution",
       "count": 8
     },
     {
@@ -711,11 +707,23 @@
       "count": 7
     },
     {
-      "keyword": "cyber resilience",
-      "count": 6
+      "keyword": "guidelines",
+      "count": 7
     },
     {
-      "keyword": "guidelines",
+      "keyword": "regulatory technical standards",
+      "count": 7
+    },
+    {
+      "keyword": "rts",
+      "count": 7
+    },
+    {
+      "keyword": "supervisory reporting",
+      "count": 7
+    },
+    {
+      "keyword": "cyber resilience",
       "count": 6
     },
     {
@@ -735,19 +743,7 @@
       "count": 6
     },
     {
-      "keyword": "regulatory technical standards",
-      "count": 6
-    },
-    {
       "keyword": "risk culture",
-      "count": 6
-    },
-    {
-      "keyword": "rts",
-      "count": 6
-    },
-    {
-      "keyword": "stress testing",
       "count": 6
     },
     {
@@ -759,11 +755,19 @@
       "count": 5
     },
     {
+      "keyword": "stress testing",
+      "count": 5
+    },
+    {
       "keyword": "stress tests",
       "count": 5
     },
     {
       "keyword": "ai models",
+      "count": 4
+    },
+    {
+      "keyword": "authorisation",
       "count": 4
     },
     {
@@ -775,23 +779,11 @@
       "count": 4
     },
     {
-      "keyword": "crr",
-      "count": 4
-    },
-    {
-      "keyword": "esg",
-      "count": 4
-    },
-    {
       "keyword": "final report",
       "count": 4
     },
     {
       "keyword": "internal models",
-      "count": 4
-    },
-    {
-      "keyword": "pillar 3",
       "count": 4
     },
     {
@@ -807,10 +799,6 @@
       "count": 4
     },
     {
-      "keyword": "stablecoins",
-      "count": 4
-    },
-    {
       "keyword": "third party risk",
       "count": 4
     },
@@ -823,15 +811,15 @@
       "count": 3
     },
     {
-      "keyword": "authorisation",
-      "count": 3
-    },
-    {
       "keyword": "basel iii",
       "count": 3
     },
     {
       "keyword": "carbon",
+      "count": 3
+    },
+    {
+      "keyword": "esg",
       "count": 3
     },
     {
@@ -844,6 +832,10 @@
     },
     {
       "keyword": "mica",
+      "count": 3
+    },
+    {
+      "keyword": "stablecoins",
       "count": 3
     },
     {
@@ -860,6 +852,14 @@
     },
     {
       "keyword": "core principles for effective banking supervision",
+      "count": 2
+    },
+    {
+      "keyword": "credit quality",
+      "count": 2
+    },
+    {
+      "keyword": "crr",
       "count": 2
     },
     {
@@ -911,18 +911,18 @@
       "count": 2
     },
     {
-      "keyword": "scenario analysis",
+      "keyword": "pillar 3",
       "count": 2
     },
     {
-      "keyword": "securitisation",
+      "keyword": "scenario analysis",
       "count": 2
     }
   ],
   "regionSummary": [
     {
       "region": "EU",
-      "count": 274
+      "count": 275
     },
     {
       "region": "UK",
@@ -948,7 +948,7 @@
     },
     {
       "institution": "European Central Bank",
-      "count": 83
+      "count": 84
     },
     {
       "institution": "European Banking Authority",
@@ -1000,6 +1000,375 @@
     }
   ],
   "publications": [
+    {
+      "id": "6ed84a85f7afbb38",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee. The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
+      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
+      "sourceId": "sec-press",
+      "sourceName": "SEC Press Releases",
+      "institution": "U.S. Securities and Exchange Commission",
+      "region": "US",
+      "jurisdiction": "US",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T16:45:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Governance"
+      ],
+      "matchedKeywords": [
+        "board"
+      ],
+      "topicMatches": [
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "board"
+          ]
+        }
+      ],
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
+    },
+    {
+      "id": "ea8e3db76c11aec4",
+      "title": "ECB selects design for new euro banknotes",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-press",
+      "sourceName": "ECB Press",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T16:40:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/shared/pdf/banknotes-survey-results.pdf",
+        "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/shared/pdf/key-results_banknotes.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
+    },
+    {
+      "id": "2075b5e21ac06b94",
+      "title": "Report on surveys on potential new euro banknote designs",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pubbydate/2026/html/ecb.banknotedesigns_202612_short.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-publications",
+      "sourceName": "ECB Publications",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T16:40:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/shared/pdf/banknotes-survey-results.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.ecb.europa.eu//press/pubbydate/2026/html/ecb.banknotedesigns_202612_short.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
+    {
+      "id": "2f9331851d58d63c",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-press",
+      "sourceName": "ECB Press",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Governance",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "board",
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "board"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "its"
+          ]
+        }
+      ],
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "3e9b7bf3388e2f41",
+      "title": "Letter from Claudia Buch, Chair of the Supervisory Board, to Mr Emmanouil Fragkos, MEP, on banking supervision",
+      "summary": "",
+      "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.mepletter261214_Fragkos~1bd9337ca8.en.pdf",
+      "sourcePageUrl": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
+      "officialSourcePage": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
+      "sourceId": "ecb-supervision-publications",
+      "sourceName": "ECB Banking Supervision Publications",
+      "institution": "ECB Banking Supervision",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "pdfLinks": [
+        "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.mepletter261214_Fragkos~1bd9337ca8.en.pdf"
+      ],
+      "topics": [
+        "Basel / BCBS",
+        "Governance",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "banking supervision",
+        "board",
+        "supervision",
+        "supervisory"
+      ],
+      "topicMatches": [
+        {
+          "id": "basel-framework",
+          "label": "Basel / BCBS",
+          "keywords": [
+            "banking supervision"
+          ]
+        },
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "board"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervision",
+            "supervisory"
+          ]
+        }
+      ],
+      "link": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.mepletter261214_Fragkos~1bd9337ca8.en.pdf",
+      "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/pub.html",
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
+    {
+      "id": "24cb992bcce71ea4",
+      "title": "ECB extends temporary arrangement allowing banks to use ratings that assume government support",
+      "summary": "",
+      "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+      "sourcePageUrl": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
+      "officialSourcePage": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
+      "sourceId": "ecb-supervision-press",
+      "sourceName": "ECB Banking Supervision Press",
+      "institution": "ECB Banking Supervision",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "pdfLinks": [
+        "https://www.bankingsupervision.europa.eu/framework/legal-framework/ecb-legal/shared/pdf/ecb.leg_reg_2026_33.pdf",
+        "https://www.bankingsupervision.europa.eu/framework/legal-framework/ecb-legal/shared/pdf/ecb.leg_gui_2026_34.pdf"
+      ],
+      "topics": [
+        "Basel / BCBS",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "banking supervision",
+        "supervision"
+      ],
+      "topicMatches": [
+        {
+          "id": "basel-framework",
+          "label": "Basel / BCBS",
+          "keywords": [
+            "banking supervision"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervision"
+          ]
+        }
+      ],
+      "link": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+      "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/press.html",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
+    },
+    {
+      "id": "8d479825c4b94ea5",
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
+      "officialSourcePage": "https://www.eba.europa.eu/news-press",
+      "sourceId": "eba-news",
+      "sourceName": "EBA News & Press",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "pdfLinks": [
+        "https://www.eba.europa.eu/sites/default/files/2026-12/e3c0b49b-bd9a-439f-8d0a-d0f466d83db7/EBA%20statement%20on%20ECAI%20mapping%20xgs%20ratings.pdf"
+      ],
+      "topics": [
+        "Capital Requirements",
+        "Credit Risk"
+      ],
+      "matchedKeywords": [
+        "capital requirements",
+        "crr",
+        "credit quality"
+      ],
+      "topicMatches": [
+        {
+          "id": "capital-requirements",
+          "label": "Capital Requirements",
+          "keywords": [
+            "capital requirements",
+            "crr"
+          ]
+        },
+        {
+          "id": "credit-risk",
+          "label": "Credit Risk",
+          "keywords": [
+            "credit quality"
+          ]
+        }
+      ],
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
+    {
+      "id": "23218faddbb587a4",
+      "title": "ESMA publishes its data-based assessment of the structure of EU equity markets",
+      "summary": "The European Securities and Markets Authority (ESMA), the EU’s financial markets reg",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
+      "sourceId": "esma-news",
+      "sourceName": "ESMA News",
+      "institution": "European Securities and Markets Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1119406008-1739_Report_-_Call_for_evidence_on_market_structure.pdf",
+        "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA71-545613100-3060_ESMA_publishes_its_data-based_assessment_of_the_structure_of_EU_equity_markets_-_Press_release.pdf"
+      ],
+      "topics": [
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "its"
+          ]
+        }
+      ],
+      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "beb35c54621ca871",
+      "title": "​The EBA completes the initial validation of ISDA SIMM and publishes key regulatory products on initial margin authorisation",
+      "summary": "​The European Banking Authority (EBA) has today published its first decision on the validation of the International Swaps and Derivatives Association (ISDA) Standard Initial Margin Model (SIMM), alongside final draft Regulatory Technical Standards (RTS) and Guidelines on initial margin model authorisation under the European Market Infrastructure Regulation (EMIR).",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-completes-initial-validation-isda-simm-and-publishes-key-regulatory-products-initial-margin",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-completes-initial-validation-isda-simm-and-publishes-key-regulatory-products-initial-margin",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.eba.europa.eu/sites/default/files/2026-12/07f4df4d-3394-47cb-9a85-38b379202387/Decision%20on%20the%20validation%20of%20ISDA%20SIMM.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-12/28d1d0eb-dfde-49ab-98cf-1fc869f95a2a/List%20of%20validated%20entities.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-12/4c22633e-00a0-4c73-8e01-ddfef90c7050/EBA%20statement%20on%20the%20use%20of%20ISDA%20SIMM.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-12/16478d50-842e-4217-96d6-0d9108fe1824/Final%20report%20on%20RTS%20on%20the%20authorisation%20of%20initial%20margin%20models%20under%20EMIR.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-12/dd32e17d-fb62-443a-9004-745301087bcd/Final%20Report%20on%20Guidelines%20on%20the%20authorisation%20of%20initial%20margin%20models%20under%20EMIR.pdf"
+      ],
+      "topics": [
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "authorisation",
+        "guidelines",
+        "regulatory technical standards",
+        "rts",
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "authorisation",
+            "guidelines",
+            "regulatory technical standards",
+            "rts",
+            "its"
+          ]
+        }
+      ],
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
     {
       "id": "1331167ceff4703a",
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
@@ -1411,6 +1780,7 @@
         "https://www.ecb.europa.eu/pub/pdf/other/ecb.jointreportecbesrb202501~f5cf374d79.en.pdf",
         "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2559~15125406fd.en.pdf",
         "https://www.bis.org/publications/201012-guidelines-guidance-national-authorities-operating-countercyclical-capital-buffer.pdf",
+        "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2951~e55e828e44.en.pdf",
         "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op400.en.pdf",
         "https://www.dnb.nl/media/jd2kn22b/working_paper_no-_738.pdf",
         "https://www.imf.org/external/pubs/ft/wp/2010/wp1044.pdf",
@@ -1418,6 +1788,7 @@
         "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2567~92c5048dbb.en.pdf",
         "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2828~9c4e7428de.en.pdf?da9d17bebe0445c84a1c5b18081564dd",
         "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/wp/2011/_wp11250.pdf",
+        "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2025/distributional-consequences-of-borrower-based-macroprudential-tools.pdf",
         "https://www.esrb.europa.eu/pub/pdf/recommendations/140630_ESRB_Recommendation.en.pdf",
         "https://www.imf.org/-/media/files/publications/cr/2025/english/1eurea2025003.pdf",
         "https://www.bis.org/publications/costs-and-benefits-bank-capital-review-literature.pdf"
@@ -2455,8 +2826,8 @@
       "publishedAt": "2026-12-08T10:00:00.000Z",
       "pdfLinks": [
         "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/consultation-paper/2026/december/cp1826app.pdf#page=3",
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/consultation-paper/2026/december/cp1826app.pdf#page=30",
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/consultation-paper/2026/december/cp1826app.pdf#page=33"
+        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/consultation-paper/2026/december/cp1826app.pdf#page=28",
+        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/consultation-paper/2026/december/cp1826app.pdf#page=31"
       ],
       "topics": [
         "Supervision / Enforcement"
@@ -3706,62 +4077,6 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
-      "id": "41f2759447ef8559",
-      "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
-      "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
-      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
-      "officialSourcePage": "https://www.eba.europa.eu/news-press",
-      "sourceId": "eba-news",
-      "sourceName": "EBA News & Press",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-01T14:58:38.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2025-10/b9fe2713-117b-440f-aae0-bdcb8832c3e0/EBA%20Work%20programme%202026.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/2b8940fd-27d2-435d-9623-a2624ab5f0a7/Report%20on%20stablecoin%20market%20developments.pdf"
-      ],
-      "topics": [
-        "Liquidity",
-        "Crypto / Digital Assets",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "liquidity",
-        "stablecoin",
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "liquidity",
-          "label": "Liquidity",
-          "keywords": [
-            "liquidity"
-          ]
-        },
-        {
-          "id": "crypto-digital-assets",
-          "label": "Crypto / Digital Assets",
-          "keywords": [
-            "stablecoin"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory"
-          ]
-        }
-      ],
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
-      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
-      "updateType": "Statistics / Data",
-      "updateTypeDetail": "Statistics / data"
-    },
-    {
       "id": "6752908673e9fa0f",
       "title": "Claudia Buch: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "summary": "",
@@ -3892,9 +4207,7 @@
       "jurisdiction": "UK",
       "sourceType": "rss",
       "publishedAt": "2026-12-01T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/regulatory-reporting/insurance/2026/solvency-uk-regulatory-reporting-reformsqa2026.pdf"
-      ],
+      "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
       "topicMatches": [],
@@ -3917,11 +4230,7 @@
       "jurisdiction": "UK",
       "sourceType": "rss",
       "publishedAt": "2026-12-01T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/december/ps2226app1.pdf",
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/december/ps2226app7.pdf",
-        "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/december/ps2226app8.pdf"
-      ],
+      "pdfLinks": [],
       "topics": [
         "Capital Requirements",
         "Supervision / Enforcement"
@@ -3998,6 +4307,59 @@
       "updateTypeDetail": "News / announcement"
     },
     {
+      "id": "5810ed9ecb2ac638",
+      "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+      "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Liquidity",
+        "Crypto / Digital Assets",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "liquidity",
+        "stablecoin",
+        "supervisory"
+      ],
+      "topicMatches": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "keywords": [
+            "liquidity"
+          ]
+        },
+        {
+          "id": "crypto-digital-assets",
+          "label": "Crypto / Digital Assets",
+          "keywords": [
+            "stablecoin"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervisory"
+          ]
+        }
+      ],
+      "updateType": "Statistics / Data",
+      "updateTypeDetail": "Statistics / data"
+    },
+    {
       "id": "3bdb49a2f86fe3d7",
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "summary": "",
@@ -4011,9 +4373,7 @@
       "jurisdiction": "EU",
       "sourceType": "rss",
       "publishedAt": "2026-11-30T14:30:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130_annex1~b6c13f80d5.en.pdf"
-      ],
+      "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
       "topicMatches": [],
@@ -4157,52 +4517,6 @@
       ],
       "updateType": "Publications / Reports",
       "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "c940cc409c3b1e04",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-press",
-      "sourceName": "ECB Press",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-28T08:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
-      "updateType": "Speeches / Interviews / Blogs",
-      "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
-      "id": "25c47ef9399c9484",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-press",
-      "sourceName": "ECB Press",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
-      "updateType": "Statistics / Data",
-      "updateTypeDetail": "Statistics / data"
     },
     {
       "id": "03af601a77aeca50",
@@ -4521,7 +4835,7 @@
     {
       "id": "60111f7192337112",
       "title": "The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA",
-      "summary": "The European Banking Authority (EBA) today published a follow-up report on the application of its Guidelines on the definition of default (DoD), confirming strong implementation across all reviewed EU/EEA jurisdictions and a high degree of supervisory convergence in the application of the framework. 25 NOVEMBER 2026 ​EBA publishes hotfix for the reporting framework v4.4 - Phase 1 ​The European Banking Authority (EBA) has issued a hotfix for its Reporting Framework version 4.4 - Phase 1, addressing technical issues identified following the release of the final technical package.",
+      "summary": "The European Banking Authority (EBA) today published a follow-up report on the application of its Guidelines on the definition of default (DoD), confirming strong implementation across all reviewed EU/EEA jurisdictions and a high degree of supervisory convergence in the application of the framework. 25 NOVEMBER 2026 ​EBA publishes hotfix for the reporting framework v4.4 - Phase 1 ​The European Banking Authority (EBA) has issued a hotfix for its Reporting Framework version 4.4 - Phase 1, addressing technical issues identified following the release of the final technical package. Pagination Current page 1 Page 2 <a href=\"?page=2\" class=\"pager__link\" t",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-follow-review-confirms-high-level-supervisory-convergence-applying-default-rules-across-eueea",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-follow-review-confirms-high-level-supervisory-convergence-applying-default-rules-across-eueea",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -4773,66 +5087,9 @@
       "updateTypeDetail": "News / announcement"
     },
     {
-      "id": "2e23544a387e702d",
-      "title": "EBA ESG risk dashboard shows stable climate risk exposures and continued improvements in data quality",
-      "summary": "The European Banking Authority (EBA) today published its latest Environmental, Social and Governance (ESG) risk dashboard, showing continued stability in banks’ transition and physical climate risk indicators across the EU/EEA in second half of 2025. The results also indicate gradual improvements in the availability and quality of climate-related data, particularly for energy efficiency assessments of mortgage portfolios, supporting more robust climate risk monitoring in the banking sector.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-esg-risk-dashboard-shows-stable-climate-risk-exposures-and-continued-improvements-data-quality",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-esg-risk-dashboard-shows-stable-climate-risk-exposures-and-continued-improvements-data-quality",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Climate / ESG",
-        "Governance",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "climate",
-        "climate risk",
-        "esg",
-        "governance",
-        "its"
-      ],
-      "topicMatches": [
-        {
-          "id": "climate-esg",
-          "label": "Climate / ESG",
-          "keywords": [
-            "climate",
-            "climate risk",
-            "esg"
-          ]
-        },
-        {
-          "id": "governance",
-          "label": "Governance",
-          "keywords": [
-            "governance"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "its"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "1c62c49c5afcb728",
       "title": "​EBA publishes hotfix for the reporting framework v4.4 - Phase 1",
-      "summary": "​The European Banking Authority (EBA) has issued a hotfix for its Reporting Framework version 4.4 - Phase 1, addressing technical issues identified following the release of the final technical package. 25 NOVEMBER 2026 The EBA examines the use of stablecoins, including EMTs, in decentralised finance The European Banking Authority (EBA) today published a Report analysing the use of EMTs and other selected stablecoins in DeFi and the implications for consumers and supervisors.",
+      "summary": "​The European Banking Authority (EBA) has issued a hotfix for its Reporting Framework version 4.4 - Phase 1, addressing technical issues identified following the release of the final technical package. Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 Page 6",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-hotfix-reporting-framework-v44-phase-1",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-hotfix-reporting-framework-v44-phase-1",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -4847,23 +5104,14 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "pdfLinks": [],
       "topics": [
-        "Crypto / Digital Assets",
         "Reporting / Disclosure",
         "Supervision / Enforcement"
       ],
       "matchedKeywords": [
-        "stablecoins",
         "reporting",
         "its"
       ],
       "topicMatches": [
-        {
-          "id": "crypto-digital-assets",
-          "label": "Crypto / Digital Assets",
-          "keywords": [
-            "stablecoins"
-          ]
-        },
         {
           "id": "reporting-disclosure",
           "label": "Reporting / Disclosure",
@@ -5403,7 +5651,7 @@
     {
       "id": "c694a0dab8d64db7",
       "title": "The EBA publishes updated information on third-country groups and branches operating in the EU/EEA",
-      "summary": "The European Banking Authority (EBA) has published its 2026 update on third-country groups and third-country branches operating in the European Union and the European Economic Area (EU/EEA). The publication provides a comprehensive overview of the presence, ownership structures and organisational arrangements of third-country banking groups active across the EU/EEA, supporting transparency in the European banking sector. Pagination Current page 1 Page 2 Page 3 Page 4 Page 5",
+      "summary": "The European Banking Authority (EBA) has published its 2026 update on third-country groups and third-country branches operating in the European Union and the European Economic Area (EU/EEA). The publication provides a comprehensive overview of the presence, ownership structures and organisational arrangements of third-country banking groups active across the EU/EEA, supporting transparency in the European banking sector.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-updated-information-third-country-groups-and-branches-operating-eueea",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-updated-information-third-country-groups-and-branches-operating-eueea",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -6193,14 +6441,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "5bd5d044f0a226a8",
+      "id": "0c95e3f9aef8b851",
       "title": "Monetary policy, segmented capital markets and innovation",
       "summary": "We identify a novel mechanism linking monetary policy, innovation, and capital-market segmentation. When capital markets are imperfectly integrated, contractionary monetary policy tightens the financing constraints of externally financed firms, amplifying the decline in innovation induced by tighter financial conditions; monetary easing operates in reverse. Using granular euro-area firm-level data on balance sheets and patenting, matched with bank-level and credit-registry information, we show that monetary policy affects innovation through financing constraints. The effects are strongest for firms with high intangible intensity and for firms operating in AI-related sectors.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -6213,9 +6461,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "8f2b751b51737892",
@@ -8442,6 +8690,56 @@
       "updateTypeDetail": "Working paper / research"
     },
     {
+      "id": "f193d0194ce082a9",
+      "title": "​The EBA publishes a no-action letter and technical considerations to support the implementation of the market risk framework for EU banks",
+      "summary": "​The European Banking Authority (EBA) today published a no-action letter on the boundary between the banking book and the trading book and shared technical clarifications on issues linked to the European Commission’s Delegated Act modifying the calculation of own funds requirements for market risk based on the Fundamental Review of the Trading Book (FRTB) framework. The measures support a consistent and harmonised implementation of the revised framework across the EU.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-11-02T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Capital Requirements",
+        "Market Risk"
+      ],
+      "matchedKeywords": [
+        "own funds",
+        "market risk",
+        "trading book",
+        "frtb",
+        "fundamental review of the trading book"
+      ],
+      "topicMatches": [
+        {
+          "id": "capital-requirements",
+          "label": "Capital Requirements",
+          "keywords": [
+            "own funds"
+          ]
+        },
+        {
+          "id": "market-risk",
+          "label": "Market Risk",
+          "keywords": [
+            "market risk",
+            "trading book",
+            "frtb",
+            "fundamental review of the trading book"
+          ]
+        }
+      ],
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
+    {
       "id": "4cf8e95bd9edf904",
       "title": "The ​EBA extends some consultation deadlines due to website maintenance​",
       "summary": "On 21 October 2026, CERT-EU, the cybersecurity service for the EU institutions, bodies and agencies, alerted organisations to two critical security flaws in software used to run many websites, including that of the European Banking Authority (EBA). As a precaution, the EBA took its website offline on Wednesday 21 October 2026 at 13:00 CEST while the necessary security updates were applied. The website was restored on Thursday 22 October 2026 at 14:00 CEST.",
@@ -8751,50 +9049,6 @@
       "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
-    },
-    {
-      "id": "1792efd9db4c68a7",
-      "title": "ESMA proposes simpler EU Taxonomy reporting",
-      "summary": "The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting",
-      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
-      "sourceId": "esma-news",
-      "sourceName": "ESMA News",
-      "institution": "European Securities and Markets Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Climate / ESG",
-        "Reporting / Disclosure"
-      ],
-      "matchedKeywords": [
-        "taxonomy",
-        "reporting"
-      ],
-      "topicMatches": [
-        {
-          "id": "climate-esg",
-          "label": "Climate / ESG",
-          "keywords": [
-            "taxonomy"
-          ]
-        },
-        {
-          "id": "reporting-disclosure",
-          "label": "Reporting / Disclosure",
-          "keywords": [
-            "reporting"
-          ]
-        }
-      ],
-      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting",
-      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "8e1e70dfed62cc74",
@@ -9183,59 +9437,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "6ee53b0318452c89",
-      "title": "Patrick Montagner: Stress testing in a changing risk environment",
-      "summary": "",
-      "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261023~32ca63a9d1.en.html",
-      "sourcePageUrl": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
-      "officialSourcePage": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
-      "sourceId": "ecb-supervision-press",
-      "sourceName": "ECB Banking Supervision Press",
-      "institution": "ECB Banking Supervision",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-10-23T08:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Basel / BCBS",
-        "Stress Testing",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "banking supervision",
-        "stress testing",
-        "supervision"
-      ],
-      "topicMatches": [
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "banking supervision"
-          ]
-        },
-        {
-          "id": "stress-testing",
-          "label": "Stress Testing",
-          "keywords": [
-            "stress testing"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervision"
-          ]
-        }
-      ],
-      "link": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261023~32ca63a9d1.en.html",
-      "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/press.html",
-      "updateType": "Speeches / Interviews / Blogs",
-      "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
       "id": "b1fd079991759213",
       "title": "​The EBA appoints Kristīne Černaja-Mežmale as its new Vice-Chair",
       "summary": "​The Board of Supervisors of the European Banking Authority (EBA) has elected Kristīne Černaja-Mežmale as its Vice-Chair for a duration of two and a half years. Ms Černaja-Mežmale will take up her new role on 1 November 2026 when the current EBA Vice-Chair, Helmut Ettl starts his new role as Executive Director of the International Monetary Fund (IMF). 22 OCTOBER 2026 The ​EBA extends some consultation deadlines due to website maintenance​ On 21 October 2026, CERT-EU, the cybersecurity service for the EU institutions, bodies and agencies, alerted organisations to two critical security flaws in software used to run many websites, including that of the European Banking Authority (EBA).",
@@ -9426,29 +9627,6 @@
       "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
-    },
-    {
-      "id": "62d99283d9e5f56e",
-      "title": "SEC, FSA Hold Autumn Financial Regulatory Dialogue",
-      "summary": "The U. S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in Tokyo on Oct. 19, 2026. The SEC–FSA Dialogue builds upon longstanding efforts between the two…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue",
-      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
-      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
-      "sourceId": "sec-press",
-      "sourceName": "SEC Press Releases",
-      "institution": "U.S. Securities and Exchange Commission",
-      "region": "US",
-      "jurisdiction": "US",
-      "sourceType": "rss",
-      "publishedAt": "2026-10-20T12:51:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue",
-      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "5f948cab90af5ca5",
@@ -9651,7 +9829,7 @@
     {
       "id": "380853151f316c08",
       "title": "European Supervisory Authorities set priorities for 2027",
-      "summary": "The Joint Committee of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) published today its Annual Work Programme for 2027, setting out its priorities for addressing cross-sectoral risks and strengthening coordination across the European Union's financial sector. 12 OCTOBER 2026 ​The EBA releases the final technical package for release 4.4 of its reporting and Pillar 3 disclosure framework ​The European Banking Authority (EBA) today released the final technical package for version 4.4 of its reporting and disclosure framework, covering IFRS 18 reporting, Pillar 3 ESG disclosures and other technical amendments.",
+      "summary": "The Joint Committee of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) published today its Annual Work Programme for 2027, setting out its priorities for addressing cross-sectoral risks and strengthening coordination across the European Union's financial sector. Pagination First page Previous page Page 1 Current page 2 <a href=\"?page=2\" class=\"pager__link\"",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-set-priorities-2027",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-set-priorities-2027",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -9666,43 +9844,13 @@
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "pdfLinks": [],
       "topics": [
-        "Basel / BCBS",
-        "Climate / ESG",
-        "Reporting / Disclosure",
         "Supervision / Enforcement"
       ],
       "matchedKeywords": [
-        "pillar 3",
-        "esg",
-        "reporting",
-        "disclosure",
         "supervisory",
         "its"
       ],
       "topicMatches": [
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "pillar 3"
-          ]
-        },
-        {
-          "id": "climate-esg",
-          "label": "Climate / ESG",
-          "keywords": [
-            "esg"
-          ]
-        },
-        {
-          "id": "reporting-disclosure",
-          "label": "Reporting / Disclosure",
-          "keywords": [
-            "reporting",
-            "disclosure",
-            "pillar 3"
-          ]
-        },
         {
           "id": "supervision-enforcement",
           "label": "Supervision / Enforcement",
@@ -9716,7 +9864,46 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
-      "id": "566ebb589295df7c",
+      "id": "7fdafc187e73b876",
+      "title": "The EBA publishes Final Report on draft amendments to technical standards on prudential requirements for central securities depositories",
+      "summary": "The European Banking Authority (EBA) today published a report proposing draft amendments to the Regulatory Technical Standards (RTS) on certain prudential requirements for central securities depositories (CSDs) and designated credit institutions offering ‘banking-type ancillary services’. This mostly responds to changes introduced by the Central Securities Depositories Regulation (CSDR) “Refit”, notably those allowing banking CSDs to provide banking-type ancillary services to other CSDs.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-final-report-draft-amendments-technical-standards-prudential-requirements-central",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-final-report-draft-amendments-technical-standards-prudential-requirements-central",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "final report",
+        "regulatory technical standards",
+        "rts"
+      ],
+      "topicMatches": [
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "final report",
+            "regulatory technical standards",
+            "rts"
+          ]
+        }
+      ],
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "15644904b16d0f18",
       "title": "​The EBA releases the final technical package for release 4.4 of its reporting and Pillar 3 disclosure framework",
       "summary": "​The European Banking Authority (EBA) today released the final technical package for version 4.4 of its reporting and disclosure framework, covering IFRS 18 reporting, Pillar 3 ESG disclosures and other technical amendments. 12 OCTOBER 2026 The EBA publishes Final Report on draft amendments to technical standards on prudential requirements for central securities depositories The European Banking Authority (EBA) today published a report proposing draft amendments to the Regulatory Technical Standards (RTS) on certain prudential requirements for central securities depositories (CSDs) and designated credit institutions offering ‘banking-type ancillary services’.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-releases-final-technical-package-release-44-its-reporting-and-pillar-3-disclosure-framework",
@@ -9730,7 +9917,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-10-13T00:00:00.000Z",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
       "pdfLinks": [],
       "topics": [
         "Basel / BCBS",
@@ -9780,45 +9967,6 @@
             "regulatory technical standards",
             "rts",
             "its"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
-      "id": "7fdafc187e73b876",
-      "title": "The EBA publishes Final Report on draft amendments to technical standards on prudential requirements for central securities depositories",
-      "summary": "The European Banking Authority (EBA) today published a report proposing draft amendments to the Regulatory Technical Standards (RTS) on certain prudential requirements for central securities depositories (CSDs) and designated credit institutions offering ‘banking-type ancillary services’. This mostly responds to changes introduced by the Central Securities Depositories Regulation (CSDR) “Refit”, notably those allowing banking CSDs to provide banking-type ancillary services to other CSDs. Pagination First page Previous page Page 1 <li class=\"pager__item pa",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-final-report-draft-amendments-technical-standards-prudential-requirements-central",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-final-report-draft-amendments-technical-standards-prudential-requirements-central",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-10-12T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "final report",
-        "regulatory technical standards",
-        "rts"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "final report",
-            "regulatory technical standards",
-            "rts"
           ]
         }
       ],
@@ -11880,9 +12028,66 @@
       "updateTypeDetail": "Publication / report"
     },
     {
+      "id": "aca48a76b41421da",
+      "title": "EBA ESG risk dashboard shows stable climate risk exposures and continued improvements in data quality",
+      "summary": "The European Banking Authority (EBA) today published its latest Environmental, Social and Governance (ESG) risk dashboard, showing continued stability in banks’ transition and physical climate risk indicators across the EU/EEA in second half of 2025. The results also indicate gradual improvements in the availability and quality of climate-related data, particularly for energy efficiency assessments of mortgage portfolios, supporting more robust climate risk monitoring in the banking sector.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-esg-risk-dashboard-shows-stable-climate-risk-exposures-and-continued-improvements-data-quality",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-esg-risk-dashboard-shows-stable-climate-risk-exposures-and-continued-improvements-data-quality",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-08-06T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "Climate / ESG",
+        "Governance",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "climate",
+        "climate risk",
+        "esg",
+        "governance",
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "climate-esg",
+          "label": "Climate / ESG",
+          "keywords": [
+            "climate",
+            "climate risk",
+            "esg"
+          ]
+        },
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "governance"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "its"
+          ]
+        }
+      ],
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
       "id": "8dd44e6f4adb5176",
       "title": "​The EBA consults on reporting framework for validation and monitoring of ISDA Standard Initial Margin Model",
-      "summary": "​The European Banking Authority (EBA) is consulting on a new reporting framework to support the validation and ongoing monitoring of initial margin models based on the ‘Standard Initial Margin Model’ (SIMM) developed by the International Swaps and Derivatives Association (ISDA). The proposed reporting requirements will provide the EBA with information necessary to effectively perform its role as central validator of pro forma models under EMIR, while ensuring a proportionate approach for reporting entities. The consultation runs until 2 November 2026. Pagination First page Previous page Page 1",
+      "summary": "​The European Banking Authority (EBA) is consulting on a new reporting framework to support the validation and ongoing monitoring of initial margin models based on the ‘Standard Initial Margin Model’ (SIMM) developed by the International Swaps and Derivatives Association (ISDA). The proposed reporting requirements will provide the EBA with information necessary to effectively perform its role as central validator of pro forma models under EMIR, while ensuring a proportionate approach for reporting entities. The consultation runs until 2 November 2026.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-reporting-framework-validation-and-monitoring-isda-standard-initial-margin-model",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-reporting-framework-validation-and-monitoring-isda-standard-initial-margin-model",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -12090,56 +12295,6 @@
       ],
       "updateType": "Rules / Standards / Guidance",
       "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
-      "id": "38383e9cb7904327",
-      "title": "​The EBA publishes a no-action letter and technical considerations to support the implementation of the market risk framework for EU banks",
-      "summary": "​The European Banking Authority (EBA) today published a no-action letter on the boundary between the banking book and the trading book and shared technical clarifications on issues linked to the European Commission’s Delegated Act modifying the calculation of own funds requirements for market risk based on the Fundamental Review of the Trading Book (FRTB) framework. The measures support a consistent and harmonised implementation of the revised framework across the EU.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-08-03T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Capital Requirements",
-        "Market Risk"
-      ],
-      "matchedKeywords": [
-        "own funds",
-        "market risk",
-        "trading book",
-        "frtb",
-        "fundamental review of the trading book"
-      ],
-      "topicMatches": [
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "own funds"
-          ]
-        },
-        {
-          "id": "market-risk",
-          "label": "Market Risk",
-          "keywords": [
-            "market risk",
-            "trading book",
-            "frtb",
-            "fundamental review of the trading book"
-          ]
-        }
-      ],
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "f0d7b7df808d7459",
@@ -13231,65 +13386,6 @@
       "updateTypeDetail": "Event / conference"
     },
     {
-      "id": "6c4b7ff3e5b9a1c2",
-      "title": "​The EBA publishes 2025 loss data for immovable property markets under Article 430a of the Capital Requirements Regulation",
-      "summary": "​The European Banking Authority (EBA) today published its annual dataset on losses and exposures for residential and commercial immovable property across the European Union and European Economic Area for 2025, in line with Article 430a(3) of the Capital Requirements Regulation (CRR). The publication provides a centralised and harmonised source of data on losses and exposures relating to residential and commercial immovable property across the EU/EEA. The data are drawn from supervisory reporting submitted by institutions and are presented by national immovable property market.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-2025-loss-data-immovable-property-markets-under-article-430a-capital-requirements",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-2025-loss-data-immovable-property-markets-under-article-430a-capital-requirements",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-07-07T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Capital Requirements",
-        "Reporting / Disclosure",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "capital requirements",
-        "crr",
-        "reporting",
-        "supervisory reporting",
-        "supervisory",
-        "its"
-      ],
-      "topicMatches": [
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "capital requirements",
-            "crr"
-          ]
-        },
-        {
-          "id": "reporting-disclosure",
-          "label": "Reporting / Disclosure",
-          "keywords": [
-            "reporting",
-            "supervisory reporting"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory",
-            "its"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "2e7108e3b97869e9",
       "title": "​The EBA publishes final Guidelines on the authorisation of third-country branches under the Capital Requirements Directive",
       "summary": "​The European Banking Authority (EBA) today published its final Guidelines on authorisation of third-country credit institutions to set-up a third-country branch (TCB) in a Member State. These Guidelines were mandated by the Capital Requirements Directive (CRD6) which introduced a new regime for TCBs and contribute to the harmonised access to the EU market for banking services. 7 JULY 2026 The ESAs support ESRB warning on systemic cyber risks from frontier AI models The European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) welcome and support today’s warning from European Systemic Risk Board (ESRB) on the systemic cyber risks posed by frontier AI models.",
@@ -13360,7 +13456,7 @@
     {
       "id": "69f963ebdd11ab5f",
       "title": "The ESAs support ESRB warning on systemic cyber risks from frontier AI models",
-      "summary": "The European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) welcome and support today’s warning from European Systemic Risk Board (ESRB) on the systemic cyber risks posed by frontier AI models. 6 JULY 2026 ​The EBA publishes 2025 loss data for immovable property markets under Article 430a of the Capital Requirements Regulation ​The European Banking Authority (EBA) today published its annual dataset on losses and exposures for residential and commercial immovable property across the European Union and European Economic Area for 2025, in line with Article 430a(3) of the Capital Requirements Regulation (CRR).",
+      "summary": "The European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) welcome and support today’s warning from European Systemic Risk Board (ESRB) on the systemic cyber risks posed by frontier AI models. Pagination First page Previous page Page 1 Page 2 <a",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/esas-support-esrb-warning-systemic-cyber-risks-frontier-ai-models",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/esas-support-esrb-warning-systemic-cyber-risks-frontier-ai-models",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -13376,17 +13472,13 @@
       "pdfLinks": [],
       "topics": [
         "AI",
-        "Capital Requirements",
         "Governance",
         "Supervision / Enforcement"
       ],
       "matchedKeywords": [
         "ai models",
-        "capital requirements",
-        "crr",
         "board",
-        "supervisory",
-        "its"
+        "supervisory"
       ],
       "topicMatches": [
         {
@@ -13394,14 +13486,6 @@
           "label": "AI",
           "keywords": [
             "ai models"
-          ]
-        },
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "capital requirements",
-            "crr"
           ]
         },
         {
@@ -13415,13 +13499,12 @@
           "id": "supervision-enforcement",
           "label": "Supervision / Enforcement",
           "keywords": [
-            "supervisory",
-            "its"
+            "supervisory"
           ]
         }
       ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "74bc51ce927362ef",
@@ -13501,84 +13584,6 @@
       ],
       "updateType": "Speeches / Interviews / Blogs",
       "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
-      "id": "40981b32b968df86",
-      "title": "Targeted EBA peer review finds high compliance on Pillar 3 disclosures but calls for greater consistency",
-      "summary": "The European Banking Authority (EBA) today published the results of its targeted Peer Review on the supervision of compliance with the Capital Requirements Regulation (CRR) and the Bank Recovery and Resolution Directive (BRRD) provisions aiming to facilitate market discipline through bank disclosure (“Pillar 3”). The Review found that the competent authorities under review have fully or largely embedded Pillar 3 requirements into their supervisory frameworks and that their practices are efficient overall. Consistency across jurisdictions could, however, improve. Pagination First page Previous page Page 1 </",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/targeted-eba-peer-review-finds-high-compliance-pillar-3-disclosures-calls-greater-consistency",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/targeted-eba-peer-review-finds-high-compliance-pillar-3-disclosures-calls-greater-consistency",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-07-02T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Basel / BCBS",
-        "Capital Requirements",
-        "Reporting / Disclosure",
-        "Supervision / Enforcement",
-        "Recovery / Resolution"
-      ],
-      "matchedKeywords": [
-        "pillar 3",
-        "capital requirements",
-        "crr",
-        "disclosure",
-        "supervision",
-        "supervisory",
-        "its",
-        "resolution"
-      ],
-      "topicMatches": [
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "pillar 3"
-          ]
-        },
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "capital requirements",
-            "crr"
-          ]
-        },
-        {
-          "id": "reporting-disclosure",
-          "label": "Reporting / Disclosure",
-          "keywords": [
-            "disclosure",
-            "pillar 3"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervision",
-            "supervisory",
-            "its"
-          ]
-        },
-        {
-          "id": "resolution-recovery",
-          "label": "Recovery / Resolution",
-          "keywords": [
-            "resolution"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
     },
     {
       "id": "e9a02680d13a705e",
@@ -13672,52 +13677,6 @@
       "sourceFeedUrl": "https://www.federalreserve.gov/feeds/press_bcreg.xml",
       "updateType": "Other",
       "updateTypeDetail": "Other update"
-    },
-    {
-      "id": "393f28b1bf919b62",
-      "title": "List of supervised entities - Cut-off date 1 May 2026",
-      "summary": "",
-      "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.listofsupervisedentities202606.en.pdf",
-      "sourcePageUrl": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
-      "officialSourcePage": "https://www.bankingsupervision.europa.eu/home/rss/html/index.en.html",
-      "sourceId": "ecb-supervision-publications",
-      "sourceName": "ECB Banking Supervision Publications",
-      "institution": "ECB Banking Supervision",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-06-26T08:00:00.000Z",
-      "pdfLinks": [
-        "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.listofsupervisedentities202606.en.pdf"
-      ],
-      "topics": [
-        "Basel / BCBS",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "banking supervision",
-        "supervision"
-      ],
-      "topicMatches": [
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "banking supervision"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervision"
-          ]
-        }
-      ],
-      "link": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.listofsupervisedentities202606.en.pdf",
-      "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "827f9d7cc0880f60",
@@ -20777,6 +20736,41 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
+      "id": "66cd73400d5ccf6e",
+      "title": "FCA makes investment costs clearer and simpler",
+      "summary": "People will get clear information about the cost of investing to help them better compare options and invest more confidently. This is part of a simplification of the rules by the FCA. Firms will have more freedom over how they present information, so they can communicate in ways that work for their customers. This means people will have a better idea of the costs they pay upfront and over time, as well as any charges and interest rates that apply to cash they hold. Lucy Castledine, director of consumer investments at the FCA, said:'Investing shouldn’t be harder to understand than it needs to be.",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
+      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
+      "sourceId": "fca-news",
+      "sourceName": "FCA News",
+      "institution": "Financial Conduct Authority",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": null,
+      "pdfLinks": [],
+      "topics": [
+        "Governance"
+      ],
+      "matchedKeywords": [
+        "conduct"
+      ],
+      "topicMatches": [
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "conduct"
+          ]
+        }
+      ],
+      "link": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
       "id": "ec210be004550721",
       "title": "Financial capability in a digital age",
       "summary": "Speech by Nikhil Rathi, FCA chief executive at the Future of Financial Capability and Financial Services. Today in Newcastle, I've seen how technology is reshaping financial lives, and heard from those seeing the effects first-hand. It’s reinforced just how much financial decision-making has changed. Teenagers get financial advice from 30-second videos. Parents are served ads promising to wipe out their debts in seconds. And retirees watch familiar faces tell them their money is at risk, unaware the face was generated by AI. They may not have opened their phones intending to make a financial decision.",
@@ -21264,41 +21258,6 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
-      "id": "d825a84ffdbfb57d",
-      "title": "Smarter regulation means understanding the trade-offs",
-      "summary": "Regulation inevitably involves choices. Protecting consumers and maintaining confidence in our markets are fundamental to what we do. But rules also have costs. They can affect businesses’ decisions to invest, innovate and compete. Good regulation means recognising those trade-offs and using evidence to decide where intervention will make the biggest difference. That is why economics matters so much to good regulation. At our annual Economics Conference, economists, academics, regulators and industry experts came together to explore how smarter financial regulation can support sustainable growth and innovation.",
-      "url": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
-      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
-      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
-      "sourceId": "fca-news",
-      "sourceName": "FCA News",
-      "institution": "Financial Conduct Authority",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": null,
-      "pdfLinks": [],
-      "topics": [
-        "Governance"
-      ],
-      "matchedKeywords": [
-        "conduct"
-      ],
-      "topicMatches": [
-        {
-          "id": "governance",
-          "label": "Governance",
-          "keywords": [
-            "conduct"
-          ]
-        }
-      ],
-      "link": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
-      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "21d5489ffd1b9456",
       "title": "The danger of waiting for certainty",
       "summary": "Speech by Nikhil Rathi, FCA chief executive at the Defence Investment Summit. In March 1939, Sir John Anderson, the Scottish civil servant and MP dubbed the 'Home Front Prime Minister', addressed Parliament. He issued a stark warning: across industry, defence precautions were being implemented too slowly. Because businesses were waiting to be told their responsibilities by government. No one in Britain was certain when or if an attack would come. Nevertheless, Anderson said: 'I am most anxious that no time should be lost in pressing forward with our preparations'. Four months later, his office posted the 'Civil Defence' pamphlet through the letterbox of every British business and household.",
@@ -21402,7 +21361,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21426,7 +21385,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21450,7 +21409,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21474,7 +21433,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21498,7 +21457,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21522,7 +21481,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21546,7 +21505,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21570,7 +21529,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21594,7 +21553,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21618,7 +21577,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21642,7 +21601,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21666,7 +21625,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21690,7 +21649,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21714,7 +21673,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-13T20:59:54.410Z",
+      "publishedAt": "2026-12-15T00:44:51.425Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21727,7 +21686,7 @@
   "updateTypeSummary": [
     {
       "updateType": "Speeches / Interviews / Blogs",
-      "count": 126
+      "count": 124
     },
     {
       "updateType": "Rules / Standards / Guidance",
@@ -21735,11 +21694,11 @@
     },
     {
       "updateType": "Publications / Reports",
-      "count": 86
+      "count": 88
     },
     {
       "updateType": "News",
-      "count": 65
+      "count": 66
     },
     {
       "updateType": "Consultations",
@@ -21747,11 +21706,11 @@
     },
     {
       "updateType": "Working Papers / Research",
-      "count": 29
+      "count": 30
     },
     {
       "updateType": "Statistics / Data",
-      "count": 18
+      "count": 17
     },
     {
       "updateType": "Source Pages",
