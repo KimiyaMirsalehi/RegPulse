@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T12:05:15.356Z",
-  "totalPublications": 492,
+  "generatedAt": "2026-12-18T21:40:40.293Z",
+  "totalPublications": 489,
   "sourceCount": 34,
   "successfulSources": 34,
   "warningSources": 0,
@@ -91,7 +91,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "rss-parser",
-      "itemCount": 10,
+      "itemCount": 8,
       "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
       "sourcePageUrl": "https://www.eba.europa.eu/news-press",
       "officialSourcePage": "https://www.eba.europa.eu/news-press",
@@ -104,7 +104,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "extra-html-list-parser",
-      "itemCount": 54,
+      "itemCount": 52,
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -338,7 +338,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "fallback-parser",
-      "itemCount": 7,
+      "itemCount": 8,
       "url": "https://www.ecb.europa.eu/rss/wppub.html",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
@@ -452,7 +452,7 @@
   "topicSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 254
+      "count": 248
     },
     {
       "topic": "Basel / BCBS",
@@ -460,7 +460,7 @@
     },
     {
       "topic": "Governance",
-      "count": 129
+      "count": 128
     },
     {
       "topic": "Reporting / Disclosure",
@@ -468,7 +468,7 @@
     },
     {
       "topic": "AML / Financial Crime",
-      "count": 36
+      "count": 35
     },
     {
       "topic": "Climate / ESG",
@@ -476,7 +476,7 @@
     },
     {
       "topic": "Capital Requirements",
-      "count": 26
+      "count": 25
     },
     {
       "topic": "Credit Risk",
@@ -492,7 +492,7 @@
     },
     {
       "topic": "DORA / Operational Resilience",
-      "count": 22
+      "count": 21
     },
     {
       "topic": "Stress Testing",
@@ -500,7 +500,7 @@
     },
     {
       "topic": "Recovery / Resolution",
-      "count": 15
+      "count": 14
     },
     {
       "topic": "Liquidity",
@@ -526,7 +526,7 @@
   "topicsSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 254
+      "count": 248
     },
     {
       "topic": "Basel / BCBS",
@@ -534,7 +534,7 @@
     },
     {
       "topic": "Governance",
-      "count": 129
+      "count": 128
     },
     {
       "topic": "Reporting / Disclosure",
@@ -542,7 +542,7 @@
     },
     {
       "topic": "AML / Financial Crime",
-      "count": 36
+      "count": 35
     },
     {
       "topic": "Climate / ESG",
@@ -550,7 +550,7 @@
     },
     {
       "topic": "Capital Requirements",
-      "count": 26
+      "count": 25
     },
     {
       "topic": "Credit Risk",
@@ -566,7 +566,7 @@
     },
     {
       "topic": "DORA / Operational Resilience",
-      "count": 22
+      "count": 21
     },
     {
       "topic": "Stress Testing",
@@ -574,7 +574,7 @@
     },
     {
       "topic": "Recovery / Resolution",
-      "count": 15
+      "count": 14
     },
     {
       "topic": "Liquidity",
@@ -608,11 +608,11 @@
     },
     {
       "keyword": "supervisory",
-      "count": 105
+      "count": 102
     },
     {
       "keyword": "its",
-      "count": 98
+      "count": 95
     },
     {
       "keyword": "board",
@@ -660,7 +660,7 @@
     },
     {
       "keyword": "capital requirements",
-      "count": 14
+      "count": 13
     },
     {
       "keyword": "liquidity",
@@ -672,10 +672,6 @@
     },
     {
       "keyword": "enforcement",
-      "count": 11
-    },
-    {
-      "keyword": "resolution",
       "count": 11
     },
     {
@@ -691,16 +687,16 @@
       "count": 10
     },
     {
+      "keyword": "resolution",
+      "count": 10
+    },
+    {
       "keyword": "transparency",
       "count": 10
     },
     {
       "keyword": "crypto",
       "count": 9
-    },
-    {
-      "keyword": "operational resilience",
-      "count": 8
     },
     {
       "keyword": "regulatory technical standards",
@@ -711,11 +707,7 @@
       "count": 8
     },
     {
-      "keyword": "final report",
-      "count": 7
-    },
-    {
-      "keyword": "fraud",
+      "keyword": "operational resilience",
       "count": 7
     },
     {
@@ -727,6 +719,14 @@
       "count": 7
     },
     {
+      "keyword": "final report",
+      "count": 6
+    },
+    {
+      "keyword": "fraud",
+      "count": 6
+    },
+    {
       "keyword": "guidelines",
       "count": 6
     },
@@ -736,10 +736,6 @@
     },
     {
       "keyword": "cyber resilience",
-      "count": 5
-    },
-    {
-      "keyword": "dora",
       "count": 5
     },
     {
@@ -775,11 +771,11 @@
       "count": 4
     },
     {
-      "keyword": "esg",
+      "keyword": "dora",
       "count": 4
     },
     {
-      "keyword": "pillar 1",
+      "keyword": "esg",
       "count": 4
     },
     {
@@ -819,14 +815,6 @@
       "count": 3
     },
     {
-      "keyword": "ict third party",
-      "count": 3
-    },
-    {
-      "keyword": "ict third-party",
-      "count": 3
-    },
-    {
       "keyword": "ifrs 9",
       "count": 3
     },
@@ -840,6 +828,10 @@
     },
     {
       "keyword": "mica",
+      "count": 3
+    },
+    {
+      "keyword": "pillar 1",
       "count": 3
     },
     {
@@ -891,19 +883,19 @@
       "count": 2
     },
     {
-      "keyword": "digital operational resilience",
-      "count": 2
-    },
-    {
-      "keyword": "digital operational resilience act",
-      "count": 2
-    },
-    {
       "keyword": "disclosure requirements",
       "count": 2
     },
     {
       "keyword": "ict risks",
+      "count": 2
+    },
+    {
+      "keyword": "ict third party",
+      "count": 2
+    },
+    {
+      "keyword": "ict third-party",
       "count": 2
     },
     {
@@ -915,14 +907,22 @@
       "count": 2
     },
     {
-      "keyword": "remuneration",
+      "keyword": "scenario analysis",
+      "count": 2
+    },
+    {
+      "keyword": "stablecoin",
+      "count": 2
+    },
+    {
+      "keyword": "tokenisation",
       "count": 2
     }
   ],
   "regionSummary": [
     {
       "region": "EU",
-      "count": 278
+      "count": 275
     },
     {
       "region": "UK",
@@ -948,11 +948,11 @@
     },
     {
       "institution": "European Central Bank",
-      "count": 83
+      "count": 84
     },
     {
       "institution": "European Banking Authority",
-      "count": 65
+      "count": 61
     },
     {
       "institution": "Bank of England",
@@ -1000,6 +1000,171 @@
     }
   ],
   "publications": [
+    {
+      "id": "2ad55bc1d37d95c8",
+      "title": "Letter from the ECB President to Mr Arkadiusz Mularczyk, MEP, on institutional matters",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261218_Mularczyk~39d579352b.en.pdf",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-publications",
+      "sourceName": "ECB Publications",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261218_Mularczyk~39d579352b.en.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261218_Mularczyk~39d579352b.en.pdf",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
+    {
+      "id": "f9bdc467e4fa2e5e",
+      "title": "Sector-specific household inflation uncertainty and monetary policy",
+      "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+      "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
+      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
+      "sourceId": "boe-publications",
+      "sourceName": "BoE Publications",
+      "institution": "Bank of England",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T14:02:00.000Z",
+      "pdfLinks": [
+        "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
+    },
+    {
+      "id": "c65d629408a1cbe8",
+      "title": "Unpacking firm wage-setting using open-text data",
+      "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+      "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
+      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
+      "sourceId": "boe-publications",
+      "sourceName": "BoE Publications",
+      "institution": "Bank of England",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T14:01:00.000Z",
+      "pdfLinks": [
+        "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
+    },
+    {
+      "id": "9a12514a0fa0a72d",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-press",
+      "sourceName": "ECB Press",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu/pub/pdf/legal/ecb.leg_con_2026_42.en.pdf",
+        "https://www.ecb.europa.eu/pub/pdf/legal/ecb.leg_con_2026_43.en.pdf",
+        "https://www.ecb.europa.eu/pub/pdf/legal/ecb.leg_con_2026_44.en.pdf",
+        "https://www.ecb.europa.eu/stats/pdf/statisticalconfidentialityprotectionreport2025.de.pdf",
+        "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/shared/pdf/banknotes-survey-results.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-06/fd5fbfa1-2efb-4122-8e91-4831469d8150/Final%20Report%20on%20revised%20SREP%20and%20supervisory%20stress%20testing%20Guidelines.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
+      "updateType": "Statistics / Data",
+      "updateTypeDetail": "Statistics / data"
+    },
+    {
+      "id": "2134f8a93586a355",
+      "title": "Drivers of credit risk of leveraged corporates",
+      "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+      "url": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates",
+      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
+      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
+      "sourceId": "boe-publications",
+      "sourceName": "BoE Publications",
+      "institution": "Bank of England",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "pdfLinks": [
+        "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates.pdf"
+      ],
+      "topics": [
+        "Credit Risk"
+      ],
+      "matchedKeywords": [
+        "credit risk"
+      ],
+      "topicMatches": [
+        {
+          "id": "credit-risk",
+          "label": "Credit Risk",
+          "keywords": [
+            "credit risk"
+          ]
+        }
+      ],
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates",
+      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
+    },
+    {
+      "id": "8884e4c75c8fbe83",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U. S. capital markets, including a notable increase in the proceeds raised through…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
+      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
+      "sourceId": "sec-press",
+      "sourceName": "SEC Press Releases",
+      "institution": "U.S. Securities and Exchange Commission",
+      "region": "US",
+      "jurisdiction": "US",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "pdfLinks": [],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
+      "updateType": "Statistics / Data",
+      "updateTypeDetail": "Statistics / data"
+    },
     {
       "id": "01695f63263ad2e2",
       "title": "Market Participants Survey results - December 2026",
@@ -1328,6 +1493,55 @@
       "updateTypeDetail": "Statistics / data"
     },
     {
+      "id": "337fb60a79a82258",
+      "title": "ESMA consults on strengthening CSD default management",
+      "summary": "The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
+      "sourceId": "esma-news",
+      "sourceName": "ESMA News",
+      "institution": "European Securities and Markets Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-2119945926-3768_Consultation_Paper_on_CSDR_Guidelines_on_CSD_participants_default_rules_and_procedures.pdf",
+        "https://www.esma.europa.eu/sites/default/files/2026-07/ESMA74-2119945926-3773_T_1_statement.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "updateType": "Consultations",
+      "updateTypeDetail": "Consultation / discussion paper"
+    },
+    {
+      "id": "d28306080e6be6b1",
+      "title": "New Q&As available",
+      "summary": "The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or u",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
+      "sourceId": "esma-news",
+      "sourceName": "ESMA News",
+      "institution": "European Securities and Markets Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
       "id": "cca19754912522c8",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -1560,55 +1774,6 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
-      "id": "f21a8dbde49189c4",
-      "title": "The EBA proposes targeted simplifications to EU remuneration rules",
-      "summary": "The European Banking Authority (EBA) today published its final Report on simplification in the area of remuneration, which it has submitted to the European Commission. The Report sets out measures to reduce regulatory complexity and compliance costs for institutions while keeping remuneration practices sound and aligned with long-term risk.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
-      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
-      "officialSourcePage": "https://www.eba.europa.eu/news-press",
-      "sourceId": "eba-news",
-      "sourceName": "EBA News & Press",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2025-10/b8e0ef8e-2d49-43fc-b917-dbca3423588c/Report%20on%20the%20efficiency%20of%20the%20regulatory%20and%20supervisory%20framework.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/cc0e8fa2-ce18-4154-83c7-db241a8696a7/Report%20on%20simplification%20in%20the%20area%20of%20remuneration%20in%20the%20banking%20sector.pdf"
-      ],
-      "topics": [
-        "Governance",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "remuneration",
-        "final report",
-        "its"
-      ],
-      "topicMatches": [
-        {
-          "id": "governance",
-          "label": "Governance",
-          "keywords": [
-            "remuneration"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "final report",
-            "its"
-          ]
-        }
-      ],
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
-      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "236e67ad5a6e661b",
       "title": "Monetary policy decisions",
       "summary": "",
@@ -1690,64 +1855,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "f4a9050742bd8d4d",
-      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
-      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilities of default (PDs) and limited and less consistent evidence on realised defaults. Since the evidence does not establish consistent risk differentials across risk factors and asset classes, the EBA does not support introducing specific Pillar 1 capital requirements for environmental and social factors at this stage.",
-      "url": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
-      "link": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-12/da3daef9-89b3-4dee-b4fb-47e025ec40c0/Report%20on%20the%20assessment%20of%20exposures%20subject%20to%20environmental%20and%20social%20factors%20in%20prudential%20regulation.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/a592ee9c-b2f9-439a-b226-6832f00e0f73/Annex%20to%20EBA%20Report%20on%20the%20assessment%20of%20exposures%20subject%20to%20environmental%20and%20social%20factors%20in%20prudential%20regulation.pdf"
-      ],
-      "topics": [
-        "Capital Requirements",
-        "Credit Risk",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "capital requirements",
-        "pillar 1",
-        "credit risk",
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "capital requirements",
-            "pillar 1"
-          ]
-        },
-        {
-          "id": "credit-risk",
-          "label": "Credit Risk",
-          "keywords": [
-            "credit risk"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory"
-          ]
-        }
-      ],
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "720c450d877cd4f9",
       "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
       "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
@@ -1822,62 +1929,6 @@
       "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
-    },
-    {
-      "id": "1b2b2056913c9486",
-      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
-      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
-      "officialSourcePage": "https://www.eba.europa.eu/news-press",
-      "sourceId": "eba-news",
-      "sourceName": "EBA News & Press",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf"
-      ],
-      "topics": [
-        "DORA / Operational Resilience",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "dora",
-        "digital operational resilience",
-        "digital operational resilience act",
-        "operational resilience",
-        "ict third-party",
-        "ict third party",
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "dora-operational-resilience",
-          "label": "DORA / Operational Resilience",
-          "keywords": [
-            "dora",
-            "digital operational resilience",
-            "digital operational resilience act",
-            "operational resilience",
-            "ict third-party",
-            "ict third party"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory"
-          ]
-        }
-      ],
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
-      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "131157fdfac2b028",
@@ -2114,59 +2165,11 @@
       "updateTypeDetail": "Statistics / data"
     },
     {
-      "id": "bd1c66037bb37313",
-      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of cri",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
-      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
-      "sourceId": "esma-news",
-      "sourceName": "ESMA News",
-      "institution": "European Securities and Markets Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "DORA / Operational Resilience",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "dora",
-        "ict third-party",
-        "ict third party",
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "dora-operational-resilience",
-          "label": "DORA / Operational Resilience",
-          "keywords": [
-            "dora",
-            "ict third-party",
-            "ict third party"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory"
-          ]
-        }
-      ],
-      "link": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
-      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
-    },
-    {
-      "id": "fcbfc6843504be6e",
+      "id": "b94dcf8869906983",
       "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
       "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA). 16 DECEMBER 2026 The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it.",
-      "url": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
-      "link": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -2227,6 +2230,54 @@
       ],
       "updateType": "Rules / Standards / Guidance",
       "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "bd1c66037bb37313",
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of cri",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
+      "sourceId": "esma-news",
+      "sourceName": "ESMA News",
+      "institution": "European Securities and Markets Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "DORA / Operational Resilience",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "dora",
+        "ict third-party",
+        "ict third party",
+        "supervisory"
+      ],
+      "topicMatches": [
+        {
+          "id": "dora-operational-resilience",
+          "label": "DORA / Operational Resilience",
+          "keywords": [
+            "dora",
+            "ict third-party",
+            "ict third party"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervisory"
+          ]
+        }
+      ],
+      "link": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "5dce1aaa3b73f1b5",
@@ -2290,54 +2341,6 @@
       "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
       "updateType": "News",
       "updateTypeDetail": "News / announcement"
-    },
-    {
-      "id": "37cd20b4cb5b9a28",
-      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
-      "summary": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holistic approach to public sector action and improve its efficiency across the 27 EU Member States.",
-      "url": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
-      "link": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-06/fa80675a-1caa-4098-822f-511c6fad0616/Report%20on%20simplifying%20the%20stacking%20orders%20of%20the%20EU%20prudential%20and%20resolution%20framework.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2025-10/b8e0ef8e-2d49-43fc-b917-dbca3423588c/Report%20on%20the%20efficiency%20of%20the%20regulatory%20and%20supervisory%20framework.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/f5852ee0-0220-4791-a41c-b055da8b76b9/Report%20on%20integrated%20coordination%20across%20EU%20public%20authorities.pdf"
-      ],
-      "topics": [
-        "Supervision / Enforcement",
-        "Recovery / Resolution"
-      ],
-      "matchedKeywords": [
-        "its",
-        "resolution"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "its"
-          ]
-        },
-        {
-          "id": "resolution-recovery",
-          "label": "Recovery / Resolution",
-          "keywords": [
-            "resolution"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
     },
     {
       "id": "c8fd20a81edf6eca",
@@ -3875,31 +3878,6 @@
       "updateTypeDetail": "News / announcement"
     },
     {
-      "id": "7a90fdeb81b18cf0",
-      "title": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
-      "summary": "The",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
-      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
-      "sourceId": "esma-news",
-      "sourceName": "ESMA News",
-      "institution": "European Securities and Markets Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA71-545613100-3065_Jimmy_Kvarnstrom_appointed_Vice-Chair_of_ESMA_-_press_release.pdf"
-      ],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
-      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
-    },
-    {
       "id": "c9313510c175fef5",
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -4242,44 +4220,6 @@
       "sourceFeedUrl": "https://www.ecb.europa.eu/rss/rbu.html",
       "updateType": "Working Papers / Research",
       "updateTypeDetail": "Working paper / research"
-    },
-    {
-      "id": "87455bed8ca628cc",
-      "title": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-      "summary": "The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
-      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
-      "sourceId": "esma-news",
-      "sourceName": "ESMA News",
-      "institution": "European Securities and Markets Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.esma.europa.eu/sites/default/files/2026-12/JC_2026_36_Financial_education_across_the_EU_Examples_of_good_practices.pdf",
-        "https://www.esma.europa.eu/sites/default/files/2026-12/JC_2026_36_Joint_ESAs_repository_of_national_competent_authorities_financial_education_initiatives.pdf"
-      ],
-      "topics": [
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory"
-          ]
-        }
-      ],
-      "link": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
-      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "ab34f39620d5fbcd",
@@ -5337,29 +5277,6 @@
       "sourceFeedUrl": "https://www.ecb.europa.eu/rss/statpress.html",
       "updateType": "Statistics / Data",
       "updateTypeDetail": "Statistics / data"
-    },
-    {
-      "id": "ba91592a62bdb90b",
-      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-press",
-      "sourceName": "ECB Press",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-02T08:40:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/press.html",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "4adbf0af8be99ed5",
@@ -6809,14 +6726,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "1e6f1eb18c99982d",
+      "id": "15c44e86763258a9",
       "title": "The geography of financial frictions",
       "summary": "This paper studies the aggregate implications of the geography of financial frictions faced by firms in Europe. Using proprietary data from the European Central Bank’s Survey on the Access to Finance of Enterprises, we document substantial regional heterogeneity in the access to external finance, which is persistent over time and matters for monetary policy: high-friction countries are less responsive to monetary shocks. We formalize these findings in a tractable New Keynesian model of a monetary union with 22 countries that are heterogeneous in financial frictions (loan recovery rate), productivity, and size.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -6829,9 +6746,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "2bb51e67a07c158c",
@@ -9208,64 +9125,6 @@
       "updateTypeDetail": "Consultation / discussion paper"
     },
     {
-      "id": "0d2d89f6f5c12718",
-      "title": "Bank of England Weekly Report 4 November 2026",
-      "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026",
-      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
-      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
-      "sourceId": "boe-publications",
-      "sourceName": "BoE Publications",
-      "institution": "Bank of England",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-05T15:17:30.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026",
-      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "cf4cf3935d7382d5",
-      "title": "Monetary Policy Report - November 2026",
-      "summary": "Our quarterly Monetary Policy Report sets out the economic analysis and inflation projections that the Monetary Policy Committee uses to make its interest rate decisions.",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
-      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
-      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
-      "sourceId": "boe-publications",
-      "sourceName": "BoE Publications",
-      "institution": "Bank of England",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-05T12:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "its"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "its"
-          ]
-        }
-      ],
-      "link": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
-      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "389f3660c369d478",
       "title": "Anneli Tuominen: Anti-money laundering: how are supervisors tackling the current challenges?",
       "summary": "",
@@ -9463,41 +9322,6 @@
       "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
       "updateType": "Working Papers / Research",
       "updateTypeDetail": "Working paper / research"
-    },
-    {
-      "id": "617bb73001eac112",
-      "title": "Response to the RPIB consultation on the Design of the Future Retail Payments Infrastructure",
-      "summary": "Consultation Response",
-      "url": "https://www.bankofengland.co.uk/paper/2026/cp/response-to-the-rpib-consultation",
-      "sourcePageUrl": "https://www.bankofengland.co.uk/rss",
-      "officialSourcePage": "https://www.bankofengland.co.uk/rss",
-      "sourceId": "boe-publications",
-      "sourceName": "BoE Publications",
-      "institution": "Bank of England",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-04T10:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Payments / Open Finance"
-      ],
-      "matchedKeywords": [
-        "payments"
-      ],
-      "topicMatches": [
-        {
-          "id": "payments-open-finance",
-          "label": "Payments / Open Finance",
-          "keywords": [
-            "payments"
-          ]
-        }
-      ],
-      "link": "https://www.bankofengland.co.uk/paper/2026/cp/response-to-the-rpib-consultation",
-      "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/publications",
-      "updateType": "Consultations",
-      "updateTypeDetail": "Consultation / discussion paper"
     },
     {
       "id": "2b614068879d6b18",
@@ -9938,41 +9762,6 @@
       "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/press.html",
       "updateType": "Speeches / Interviews / Blogs",
       "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
-      "id": "2018ae91b3bafa6a",
-      "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
-      "summary": "The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for orchestrating a fraud scheme that used false SEC filings to boost confidence in their…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
-      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
-      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
-      "sourceId": "sec-press",
-      "sourceName": "SEC Press Releases",
-      "institution": "U.S. Securities and Exchange Commission",
-      "region": "US",
-      "jurisdiction": "US",
-      "sourceType": "rss",
-      "publishedAt": "2026-10-29T16:42:37.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "AML / Financial Crime"
-      ],
-      "matchedKeywords": [
-        "fraud"
-      ],
-      "topicMatches": [
-        {
-          "id": "aml-financial-crime",
-          "label": "AML / Financial Crime",
-          "keywords": [
-            "fraud"
-          ]
-        }
-      ],
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
-      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "3a727483535e6243",
@@ -20688,6 +20477,50 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
+      "id": "716a1c5aa4b6b58a",
+      "title": "FCA secures court order to shut down Beauforce Corporation Limited",
+      "summary": "We applied to the Court to shut down Beauforce Corporation Limited (Beauforce) following evidence that it had continued providing debt management services despite restrictions put in place to protect consumers. Beauforce arranged debt management plans where customers made regular payments to the firm. It was then responsible for passing this money on to the companies they owed.",
+      "url": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
+      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
+      "sourceId": "fca-news",
+      "sourceName": "FCA News",
+      "institution": "Financial Conduct Authority",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": null,
+      "pdfLinks": [],
+      "topics": [
+        "Governance",
+        "Payments / Open Finance"
+      ],
+      "matchedKeywords": [
+        "conduct",
+        "payments"
+      ],
+      "topicMatches": [
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "conduct"
+          ]
+        },
+        {
+          "id": "payments-open-finance",
+          "label": "Payments / Open Finance",
+          "keywords": [
+            "payments"
+          ]
+        }
+      ],
+      "link": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
+    },
+    {
       "id": "cd719133f135959f",
       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the legal challenges, we identified a further data categorisation inconsistency. We do not think it likely that combined they would have a significant impact, if any, on the average compensation individual consumers would have received under the scheme. However, we recognise their impact on the ongoing and heavily contested litigation.",
@@ -20721,41 +20554,6 @@
       "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
       "updateType": "News",
       "updateTypeDetail": "News / announcement"
-    },
-    {
-      "id": "ec210be004550721",
-      "title": "Financial capability in a digital age",
-      "summary": "Speech by Nikhil Rathi, FCA chief executive at the Future of Financial Capability and Financial Services. Today in Newcastle, I've seen how technology is reshaping financial lives, and heard from those seeing the effects first-hand. It’s reinforced just how much financial decision-making has changed. Teenagers get financial advice from 30-second videos. Parents are served ads promising to wipe out their debts in seconds. And retirees watch familiar faces tell them their money is at risk, unaware the face was generated by AI. They may not have opened their phones intending to make a financial decision.",
-      "url": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
-      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
-      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
-      "sourceId": "fca-news",
-      "sourceName": "FCA News",
-      "institution": "Financial Conduct Authority",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": null,
-      "pdfLinks": [],
-      "topics": [
-        "Governance"
-      ],
-      "matchedKeywords": [
-        "conduct"
-      ],
-      "topicMatches": [
-        {
-          "id": "governance",
-          "label": "Governance",
-          "keywords": [
-            "conduct"
-          ]
-        }
-      ],
-      "link": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
-      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
-      "updateType": "Speeches / Interviews / Blogs",
-      "updateTypeDetail": "Speech / interview / blog"
     },
     {
       "id": "0ec9b6b374e2229a",
@@ -21352,11 +21150,11 @@
       "dateCorrectionReason": "Future date removed because it was likely an effective/application date, not a publication date."
     },
     {
-      "id": "a8f07b35e60d2259",
+      "id": "2bbd85688ff4cbfb",
       "title": "The EBA proposes targeted simplifications to EU remuneration rules",
       "summary": "The European Banking Authority (EBA) today published its final Report on simplification in the area of remuneration, which it has submitted to the European Commission. The Report sets out measures to reduce regulatory complexity and compliance costs for institutions while keeping remuneration practices sound and aligned with long-term risk. 17 DECEMBER 2026 The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk.",
-      "url": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
-      "link": "https://www.eba.europa.eu/index.php/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
       "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -21474,7 +21272,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21498,7 +21296,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21522,7 +21320,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21546,7 +21344,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21570,7 +21368,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21594,7 +21392,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21618,7 +21416,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21642,7 +21440,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21666,7 +21464,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21690,7 +21488,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21714,7 +21512,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21738,7 +21536,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21762,7 +21560,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21786,7 +21584,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T12:05:15.356Z",
+      "publishedAt": "2026-12-18T21:40:40.293Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21799,19 +21597,19 @@
   "updateTypeSummary": [
     {
       "updateType": "Speeches / Interviews / Blogs",
-      "count": 119
+      "count": 118
     },
     {
       "updateType": "Rules / Standards / Guidance",
-      "count": 110
+      "count": 108
     },
     {
       "updateType": "Publications / Reports",
-      "count": 81
+      "count": 78
     },
     {
       "updateType": "News",
-      "count": 74
+      "count": 71
     },
     {
       "updateType": "Consultations",
@@ -21819,11 +21617,11 @@
     },
     {
       "updateType": "Working Papers / Research",
-      "count": 30
+      "count": 34
     },
     {
       "updateType": "Statistics / Data",
-      "count": 21
+      "count": 23
     },
     {
       "updateType": "Source Pages",
