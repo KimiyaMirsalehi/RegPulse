@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:40:40.293Z",
+  "generatedAt": "2026-12-19T11:35:32.937Z",
   "totalPublications": 489,
   "sourceCount": 34,
   "successfulSources": 34,
@@ -488,7 +488,7 @@
     },
     {
       "topic": "Payments / Open Finance",
-      "count": 25
+      "count": 24
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -562,7 +562,7 @@
     },
     {
       "topic": "Payments / Open Finance",
-      "count": 25
+      "count": 24
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -1000,6 +1000,29 @@
     }
   ],
   "publications": [
+    {
+      "id": "a4a4e546bfd84c22",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS. Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
+      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
+      "sourceId": "sec-press",
+      "sourceName": "SEC Press Releases",
+      "institution": "U.S. Securities and Exchange Commission",
+      "region": "US",
+      "jurisdiction": "US",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-18T21:12:39.000Z",
+      "pdfLinks": [],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
     {
       "id": "2ad55bc1d37d95c8",
       "title": "Letter from the ECB President to Mr Arkadiusz Mularczyk, MEP, on institutional matters",
@@ -4237,53 +4260,7 @@
       "jurisdiction": "EU",
       "sourceType": "html-list",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/Key%20tips%20to%20protect%20yourself%20when%20choosing%20online%20banking%20services%20factsheet.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_DE%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.04_03_DE_LI%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.03_03_DE_LU%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.02_03_DE_AT.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.05_04_EN%20AT%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.06_03_EN_BE%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.07_04_EN%20CY%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.08_04_EN%20FI%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.09_05_EN_GR%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.02_03_EN_IR.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.12_03_EN_LV%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.10_03_EN_LI%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.13_04_EN_LT%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.11_03_EN_LU%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.03_03_EN_MT%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.14_03_EN_NL%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_GA%20IE%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_MT.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_NL.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.02_04_NL_BE%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_PL.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_PT.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_RO.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_SK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_SL.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_DA%20DK%20%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_ET%20EE%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_ES.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_FR.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.02_03_FR_BE.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.03_03_FR_LU%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_05_HR.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_IT.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_LV.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_LT.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_HU%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_04_FI.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_SV%20SE.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.02_04_SV%20FI%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_IS.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_CS%20CZ%20%20OK.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_05_EL.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/Factsheet_EL_CY_CBC_Final%20%281%29.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/31af0e33-bf7e-4a4f-93c0-2d32e1598909/2026.06532.01_03_BG%20OK.pdf"
-      ],
+      "pdfLinks": [],
       "topics": [
         "AML / Financial Crime"
       ],
@@ -9683,41 +9660,6 @@
       ],
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
-    },
-    {
-      "id": "ee67bede4797f0c9",
-      "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U. S. Repo Transactions",
-      "summary": "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of U. S. Treasury securities by issuing exemptive relief related to inter-affiliate repo…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-      "sourcePageUrl": "https://www.sec.gov/about/rss-feeds",
-      "officialSourcePage": "https://www.sec.gov/about/rss-feeds",
-      "sourceId": "sec-press",
-      "sourceName": "SEC Press Releases",
-      "institution": "U.S. Securities and Exchange Commission",
-      "region": "US",
-      "jurisdiction": "US",
-      "sourceType": "rss",
-      "publishedAt": "2026-10-30T19:30:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Payments / Open Finance"
-      ],
-      "matchedKeywords": [
-        "clearing"
-      ],
-      "topicMatches": [
-        {
-          "id": "payments-open-finance",
-          "label": "Payments / Open Finance",
-          "keywords": [
-            "clearing"
-          ]
-        }
-      ],
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-      "sourceFeedUrl": "https://www.sec.gov/news/pressreleases.rss",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "d4a9eca434a31687",
@@ -21272,7 +21214,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21296,7 +21238,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21320,7 +21262,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21344,7 +21286,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21368,7 +21310,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21392,7 +21334,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21416,7 +21358,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21440,7 +21382,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21464,7 +21406,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21488,7 +21430,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21512,7 +21454,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21536,7 +21478,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21560,7 +21502,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21584,7 +21526,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-18T21:40:40.293Z",
+      "publishedAt": "2026-12-19T11:35:32.937Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21601,7 +21543,7 @@
     },
     {
       "updateType": "Rules / Standards / Guidance",
-      "count": 108
+      "count": 109
     },
     {
       "updateType": "Publications / Reports",
@@ -21609,7 +21551,7 @@
     },
     {
       "updateType": "News",
-      "count": 71
+      "count": 70
     },
     {
       "updateType": "Consultations",
