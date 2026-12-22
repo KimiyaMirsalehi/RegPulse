@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:36:44.289Z",
+  "generatedAt": "2026-12-22T22:48:30.834Z",
   "totalPublications": 491,
   "sourceCount": 34,
   "successfulSources": 34,
@@ -452,7 +452,7 @@
   "topicSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 249
+      "count": 250
     },
     {
       "topic": "Basel / BCBS",
@@ -460,11 +460,11 @@
     },
     {
       "topic": "Governance",
-      "count": 125
+      "count": 127
     },
     {
       "topic": "Reporting / Disclosure",
-      "count": 43
+      "count": 44
     },
     {
       "topic": "AML / Financial Crime",
@@ -483,16 +483,16 @@
       "count": 26
     },
     {
-      "topic": "Crypto / Digital Assets",
-      "count": 25
-    },
-    {
       "topic": "Payments / Open Finance",
       "count": 25
     },
     {
+      "topic": "Crypto / Digital Assets",
+      "count": 24
+    },
+    {
       "topic": "DORA / Operational Resilience",
-      "count": 19
+      "count": 21
     },
     {
       "topic": "Stress Testing",
@@ -526,7 +526,7 @@
   "topicsSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 249
+      "count": 250
     },
     {
       "topic": "Basel / BCBS",
@@ -534,11 +534,11 @@
     },
     {
       "topic": "Governance",
-      "count": 125
+      "count": 127
     },
     {
       "topic": "Reporting / Disclosure",
-      "count": 43
+      "count": 44
     },
     {
       "topic": "AML / Financial Crime",
@@ -557,16 +557,16 @@
       "count": 26
     },
     {
-      "topic": "Crypto / Digital Assets",
-      "count": 25
-    },
-    {
       "topic": "Payments / Open Finance",
       "count": 25
     },
     {
+      "topic": "Crypto / Digital Assets",
+      "count": 24
+    },
+    {
       "topic": "DORA / Operational Resilience",
-      "count": 19
+      "count": 21
     },
     {
       "topic": "Stress Testing",
@@ -608,26 +608,26 @@
     },
     {
       "keyword": "supervisory",
-      "count": 99
+      "count": 100
     },
     {
       "keyword": "its",
-      "count": 98
+      "count": 99
     },
     {
       "keyword": "board",
-      "count": 90
+      "count": 92
     },
     {
       "keyword": "governance",
       "count": 29
     },
     {
-      "keyword": "climate",
-      "count": 27
+      "keyword": "reporting",
+      "count": 28
     },
     {
-      "keyword": "reporting",
+      "keyword": "climate",
       "count": 27
     },
     {
@@ -683,12 +683,12 @@
       "count": 10
     },
     {
-      "keyword": "crypto",
+      "keyword": "enforcement",
       "count": 10
     },
     {
-      "keyword": "enforcement",
-      "count": 10
+      "keyword": "crypto",
+      "count": 9
     },
     {
       "keyword": "digital euro",
@@ -715,15 +715,11 @@
       "count": 7
     },
     {
+      "keyword": "dora",
+      "count": 6
+    },
+    {
       "keyword": "regulatory technical standards",
-      "count": 7
-    },
-    {
-      "keyword": "rts",
-      "count": 7
-    },
-    {
-      "keyword": "final report",
       "count": 6
     },
     {
@@ -731,7 +727,15 @@
       "count": 6
     },
     {
+      "keyword": "rts",
+      "count": 6
+    },
+    {
       "keyword": "cyber resilience",
+      "count": 5
+    },
+    {
+      "keyword": "final report",
       "count": 5
     },
     {
@@ -763,15 +767,15 @@
       "count": 5
     },
     {
+      "keyword": "supervisory reporting",
+      "count": 5
+    },
+    {
       "keyword": "artificial intelligence",
       "count": 4
     },
     {
       "keyword": "counterparty credit risk",
-      "count": 4
-    },
-    {
-      "keyword": "dora",
       "count": 4
     },
     {
@@ -784,10 +788,6 @@
     },
     {
       "keyword": "sanctions",
-      "count": 4
-    },
-    {
-      "keyword": "supervisory reporting",
       "count": 4
     },
     {
@@ -1001,6 +1001,63 @@
   ],
   "publications": [
     {
+      "id": "4fcbc62770b11546",
+      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B. V.’s appeal against the ESAs on DORA designation",
+      "summary": "The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B. V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation",
+      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
+      "officialSourcePage": "https://www.eba.europa.eu/news-press",
+      "sourceId": "eba-news",
+      "sourceName": "EBA News & Press",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-22T13:56:56.000Z",
+      "pdfLinks": [
+        "https://www.eba.europa.eu/sites/default/files/2026-12/acbc946c-65d7-4870-950a-80045a1df872/BoA%20DORA%20case%20InterXion.pdf"
+      ],
+      "topics": [
+        "DORA / Operational Resilience",
+        "Governance",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "dora",
+        "board",
+        "supervisory",
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "dora-operational-resilience",
+          "label": "DORA / Operational Resilience",
+          "keywords": [
+            "dora"
+          ]
+        },
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "board"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervisory",
+            "its"
+          ]
+        }
+      ],
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation",
+      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
       "id": "a620414361150171",
       "title": "​The EBA publishes amended Guidelines on limits on exposures to shadow banking entities",
       "summary": "​The European Banking Authority (EBA) today published its final amended Guidelines on limits on exposures to shadow banking entities. The Guidelines set out how institutions should manage the risks arising from exposures to entities that carry out banking activities outside the prudential regulatory framework. The amendments bring them into line with the revised EU rules, while maintaining a proportionate approach.",
@@ -1088,6 +1145,61 @@
       "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
+    },
+    {
+      "id": "bdc7216e130a3ed9",
+      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B. V.’s appeal against the ESAs on DORA designation",
+      "summary": "The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, th",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
+      "sourceId": "esma-news",
+      "sourceName": "ESMA News",
+      "institution": "European Securities and Markets Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.esma.europa.eu/sites/default/files/2026-12/BoA-D-2026-3_Decision_InterXion_HeadQuarters_appeal_DORA.pdf"
+      ],
+      "topics": [
+        "DORA / Operational Resilience",
+        "Governance",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "dora",
+        "board",
+        "supervisory"
+      ],
+      "topicMatches": [
+        {
+          "id": "dora-operational-resilience",
+          "label": "DORA / Operational Resilience",
+          "keywords": [
+            "dora"
+          ]
+        },
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "board"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervisory"
+          ]
+        }
+      ],
+      "link": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
     },
     {
       "id": "20669441158f5662",
@@ -2532,8 +2644,7 @@
       "sourceType": "rss",
       "publishedAt": "2026-12-17T20:30:00.000Z",
       "pdfLinks": [
-        "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261217a1.pdf",
-        "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261217a2.pdf"
+        "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261217a1.pdf"
       ],
       "topics": [
         "Governance",
@@ -2951,54 +3062,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "eaa04187b4ea39a1",
-      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
-      "summary": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holistic approach to public sector action and improve its efficiency across the 27 EU Member States.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
-      "sourcePageUrl": "https://www.eba.europa.eu/news-press",
-      "officialSourcePage": "https://www.eba.europa.eu/news-press",
-      "sourceId": "eba-news",
-      "sourceName": "EBA News & Press",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-16T09:25:51.000Z",
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-06/fa80675a-1caa-4098-822f-511c6fad0616/Report%20on%20simplifying%20the%20stacking%20orders%20of%20the%20EU%20prudential%20and%20resolution%20framework.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2025-10/b8e0ef8e-2d49-43fc-b917-dbca3423588c/Report%20on%20the%20efficiency%20of%20the%20regulatory%20and%20supervisory%20framework.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-12/f5852ee0-0220-4791-a41c-b055da8b76b9/Report%20on%20integrated%20coordination%20across%20EU%20public%20authorities.pdf"
-      ],
-      "topics": [
-        "Supervision / Enforcement",
-        "Recovery / Resolution"
-      ],
-      "matchedKeywords": [
-        "its",
-        "resolution"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "its"
-          ]
-        },
-        {
-          "id": "resolution-recovery",
-          "label": "Recovery / Resolution",
-          "keywords": [
-            "resolution"
-          ]
-        }
-      ],
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
-      "sourceFeedUrl": "https://www.eba.europa.eu/news-press/news/rss.xml",
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
       "id": "6d0690258bfcd692",
       "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
       "summary": "",
@@ -3319,6 +3382,54 @@
       "updateTypeDetail": "News / announcement"
     },
     {
+      "id": "5213c770a5d251ff",
+      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+      "summary": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holistic approach to public sector action and improve its efficiency across the 27 EU Member States.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.eba.europa.eu/sites/default/files/2026-06/fa80675a-1caa-4098-822f-511c6fad0616/Report%20on%20simplifying%20the%20stacking%20orders%20of%20the%20EU%20prudential%20and%20resolution%20framework.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2025-10/b8e0ef8e-2d49-43fc-b917-dbca3423588c/Report%20on%20the%20efficiency%20of%20the%20regulatory%20and%20supervisory%20framework.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-12/f5852ee0-0220-4791-a41c-b055da8b76b9/Report%20on%20integrated%20coordination%20across%20EU%20public%20authorities.pdf"
+      ],
+      "topics": [
+        "Supervision / Enforcement",
+        "Recovery / Resolution"
+      ],
+      "matchedKeywords": [
+        "its",
+        "resolution"
+      ],
+      "topicMatches": [
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "its"
+          ]
+        },
+        {
+          "id": "resolution-recovery",
+          "label": "Recovery / Resolution",
+          "keywords": [
+            "resolution"
+          ]
+        }
+      ],
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
       "id": "c8fd20a81edf6eca",
       "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
       "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
@@ -3490,43 +3601,6 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
-      "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "updateType": "News",
-      "updateTypeDetail": "News / announcement"
-    },
-    {
-      "id": "9b9f2955e357ebfa",
-      "title": "ESMA calls on investors to check the status of their crypto providers",
-      "summary": "The European Securities and Markets Authority (ESMA), the EU regulator and superviso",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
-      "sourcePageUrl": "https://www.esma.europa.eu/press-news/esma-news",
-      "officialSourcePage": "https://www.esma.europa.eu/press-news/esma-news",
-      "sourceId": "esma-news",
-      "sourceName": "ESMA News",
-      "institution": "European Securities and Markets Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "pdfLinks": [
-        "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf"
-      ],
-      "topics": [
-        "Crypto / Digital Assets"
-      ],
-      "matchedKeywords": [
-        "crypto"
-      ],
-      "topicMatches": [
-        {
-          "id": "crypto-digital-assets",
-          "label": "Crypto / Digital Assets",
-          "keywords": [
-            "crypto"
-          ]
-        }
-      ],
-      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
       "sourceFeedUrl": "https://www.esma.europa.eu/press-news/esma-news",
       "updateType": "News",
       "updateTypeDetail": "News / announcement"
@@ -4899,7 +4973,7 @@
     {
       "id": "b10d1bfe7ef2e2fd",
       "title": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-      "summary": "The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview on the approaches taken by authorities to strengthen financial literacy and offers valuable information to citizens and other stakeholders interested in learning about good practices.",
+      "summary": "The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview on the approaches taken by authorities to strengthen financial literacy and offers valuable information to citizens and other stakeholders interested in learning about good practices. Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 <li class=\"pager__item p",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/new-eu-wide-repository-brings-together-financial-education-initiatives-national-financial",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/new-eu-wide-repository-brings-together-financial-education-initiatives-national-financial",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -4934,7 +5008,7 @@
     {
       "id": "2b45147e399b7979",
       "title": "The EBA finds current regulatory framework effective in managing residual credit losses",
-      "summary": "The European Banking Authority (EBA) today published its report on residual credit losses in Central Securities Depositories (CSDs), concluding that the current regulatory framework is effective in managing residual credit exposures arising from securities settlement activities. Pagination Current page 1 Page 2 Page 3 Page 4 Page 5",
+      "summary": "The European Banking Authority (EBA) today published its report on residual credit losses in Central Securities Depositories (CSDs), concluding that the current regulatory framework is effective in managing residual credit exposures arising from securities settlement activities. 8 DECEMBER 2026 The EBA updates consumer factsheet on key tips for consumers when choosing online banking services The European Banking Authority (EBA) today published an updated factsheet to help consumers make safer and more informed choices when choosing online banking services.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -4974,6 +5048,41 @@
       ],
       "updateType": "Rules / Standards / Guidance",
       "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "ab34f39620d5fbcd",
+      "title": "The EBA updates consumer factsheet on key tips for consumers when choosing online banking services",
+      "summary": "The European Banking Authority (EBA) today published an updated factsheet to help consumers make safer and more informed choices when choosing online banking services. As more financial products and services are offered online, consumers are increasingly exposed to digital marketing, fraud attempts and complex online offers. The updated factsheet provides practical tips to help consumers navigate these risks and understand their rights and obligations before signing up for a product.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "pdfLinks": [],
+      "topics": [
+        "AML / Financial Crime"
+      ],
+      "matchedKeywords": [
+        "fraud"
+      ],
+      "topicMatches": [
+        {
+          "id": "aml-financial-crime",
+          "label": "AML / Financial Crime",
+          "keywords": [
+            "fraud"
+          ]
+        }
+      ],
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "6163edf71cd87921",
@@ -5180,41 +5289,6 @@
       "topicMatches": [],
       "updateType": "Rules / Standards / Guidance",
       "updateTypeDetail": "Rule / standard / guidance"
-    },
-    {
-      "id": "5cea30de37eea054",
-      "title": "The EBA updates consumer factsheet on key tips for consumers when choosing online banking services",
-      "summary": "The European Banking Authority (EBA) today published an updated factsheet to help consumers make safer and more informed choices when choosing online banking services. As more financial products and services are offered online, consumers are increasingly exposed to digital marketing, fraud attempts and complex online offers. The updated factsheet provides practical tips to help consumers navigate these risks and understand their rights and obligations before signing up for a product.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "AML / Financial Crime"
-      ],
-      "matchedKeywords": [
-        "fraud"
-      ],
-      "topicMatches": [
-        {
-          "id": "aml-financial-crime",
-          "label": "AML / Financial Crime",
-          "keywords": [
-            "fraud"
-          ]
-        }
-      ],
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "f4e18b0fa3f025f0",
@@ -8064,7 +8138,7 @@
     {
       "id": "206d914cb98e2a90",
       "title": "EU/EEA banks continue to display resilience amid sovereign debt pressures, borrower vulnerabilities and rising cyber threats",
-      "summary": "The EBA today published its Autumn 2026 Risk Assessment Report (RAR) together with a thematic note on lending to small and medium-sized enterprises (SMEs) and the results of its Autumn 2026 Risk Assessment Questionnaire (RAQ). The findings show that EU/EEA banks remain resilient, supported by strong capital, liquidity and profitability, while continuing to increase financing to the economy. At the same time, geopolitical uncertainty, sensitivity to sovereign debt repricing, growing interconnectedness within the financial sector and evolving operational threats warrant continued vigilance.",
+      "summary": "The EBA today published its Autumn 2026 Risk Assessment Report (RAR) together with a thematic note on lending to small and medium-sized enterprises (SMEs) and the results of its Autumn 2026 Risk Assessment Questionnaire (RAQ). The findings show that EU/EEA banks remain resilient, supported by strong capital, liquidity and profitability, while continuing to increase financing to the economy. At the same time, geopolitical uncertainty, sensitivity to sovereign debt repricing, growing interconnectedness within the financial sector and evolving operational threats warrant continued vigilance. Pagination First page Previous page Page",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-continue-display-resilience-amid-sovereign-debt-pressures-borrower-vulnerabilities-and",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-continue-display-resilience-amid-sovereign-debt-pressures-borrower-vulnerabilities-and",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -8178,7 +8252,7 @@
     {
       "id": "b4970534b7a2e55a",
       "title": "​The EBA reports growing market share of third-country bank subsidiaries in the EU and reduced foreign currency mismatches",
-      "summary": "​The European Banking Authority (EBA) today published two Reports on the market share of subsidiaries of non-EU banks in the EU, as well as on EU banks’ assets and liabilities in foreign currencies. As of December 2025, subsidiaries of third country banking groups accounted for 10.22% of total EU banking assets, up from 9.8% a year earlier. The Reports also show that EU banks increased foreign currency funding to 25.3% of total funding, up from 24.8% as of December 2024, helping to reduce currency mismatches and largely eliminate the mismatch in US dollar positions. Pagination First page Previous page Page 1",
+      "summary": "​The European Banking Authority (EBA) today published two Reports on the market share of subsidiaries of non-EU banks in the EU, as well as on EU banks’ assets and liabilities in foreign currencies. As of December 2025, subsidiaries of third country banking groups accounted for 10.22% of total EU banking assets, up from 9.8% a year earlier. The Reports also show that EU banks increased foreign currency funding to 25.3% of total funding, up from 24.8% as of December 2024, helping to reduce currency mismatches and largely eliminate the mismatch in US dollar positions.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-reports-growing-market-share-third-country-bank-subsidiaries-eu-and-reduced-foreign-currency",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-reports-growing-market-share-third-country-bank-subsidiaries-eu-and-reduced-foreign-currency",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -10034,7 +10108,7 @@
     {
       "id": "f193d0194ce082a9",
       "title": "​The EBA publishes a no-action letter and technical considerations to support the implementation of the market risk framework for EU banks",
-      "summary": "​The European Banking Authority (EBA) today published a no-action letter on the boundary between the banking book and the trading book and shared technical clarifications on issues linked to the European Commission’s Delegated Act modifying the calculation of own funds requirements for market risk based on the Fundamental Review of the Trading Book (FRTB) framework. The measures support a consistent and harmonised implementation of the revised framework across the EU.",
+      "summary": "​The European Banking Authority (EBA) today published a no-action letter on the boundary between the banking book and the trading book and shared technical clarifications on issues linked to the European Commission’s Delegated Act modifying the calculation of own funds requirements for market risk based on the Fundamental Review of the Trading Book (FRTB) framework. The measures support a consistent and harmonised implementation of the revised framework across the EU. Pagination First page Previous page Page 1 <li class=\"pager__item pager__item--number\"",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-and-technical-considerations-support-implementation-market-risk",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -10823,7 +10897,7 @@
     {
       "id": "72e4174b935db5cf",
       "title": "EBA CRR3/CRD6 dashboard shows banks maintain capital levels well above minimum requirements under the fully loaded Basel III framework",
-      "summary": "The European Banking Authority (EBA) today published its CRR3/CRD6 dashboard as of Q2 2026 for 129 banks at the highest level of consolidation across the EU/EEA. EU/EEA banks maintain capital levels well above minimum requirements under the fully loaded CRR3 framework, with an average Common Equity Tier 1 (CET1) ratio projected at 15.1%, despite an increased impact of the output floor compared with previous editions. 30 SEPTEMBER 2026 ​The EBA publishes its 2027 Work Programme ​The European Banking Authority (EBA) published today its Work Programme outlining the key areas of focus and deliverables for 2027.",
+      "summary": "The European Banking Authority (EBA) today published its CRR3/CRD6 dashboard as of Q2 2026 for 129 banks at the highest level of consolidation across the EU/EEA. EU/EEA banks maintain capital levels well above minimum requirements under the fully loaded CRR3 framework, with an average Common Equity Tier 1 (CET1) ratio projected at 15.1%, despite an increased impact of the output floor compared with previous editions. Pagination First page Previous page Page 1",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-crr3crd6-dashboard-shows-banks-maintain-capital-levels-well-above-minimum-requirements-under",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-crr3crd6-dashboard-shows-banks-maintain-capital-levels-well-above-minimum-requirements-under",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -11415,7 +11489,7 @@
     {
       "id": "2870d4ec639ce9a2",
       "title": "​The EBA publishes its 2027 Work Programme",
-      "summary": "​The European Banking Authority (EBA) published today its Work Programme outlining the key areas of focus and deliverables for 2027. The Programme also marks the first step towards a broader medium-term strategy to position the EBA as a next-generation regulator, a body developing supervision at new frontiers, and a provider of services to the supervisory and resolution community. Pagination First page Previous page Page 1 Page 2 </li",
+      "summary": "​The European Banking Authority (EBA) published today its Work Programme outlining the key areas of focus and deliverables for 2027. The Programme also marks the first step towards a broader medium-term strategy to position the EBA as a next-generation regulator, a body developing supervision at new frontiers, and a provider of services to the supervisory and resolution community. 25 SEPTEMBER 2026 EU/EEA banks display strength amid a challenging risk environment The European Banking Authority (EBA) today published its Risk Dashboard for the second quarter of 2026. It summarises the main risks and vulnerabilities of the EU/EEA banking sector based on supervisory reporting data.",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-work-programme",
       "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-work-programme",
       "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
@@ -11430,16 +11504,27 @@
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "pdfLinks": [],
       "topics": [
+        "Reporting / Disclosure",
         "Supervision / Enforcement",
         "Recovery / Resolution"
       ],
       "matchedKeywords": [
+        "reporting",
+        "supervisory reporting",
         "supervision",
         "supervisory",
         "its",
         "resolution"
       ],
       "topicMatches": [
+        {
+          "id": "reporting-disclosure",
+          "label": "Reporting / Disclosure",
+          "keywords": [
+            "reporting",
+            "supervisory reporting"
+          ]
+        },
         {
           "id": "supervision-enforcement",
           "label": "Supervision / Enforcement",
@@ -12807,47 +12892,6 @@
       "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
       "updateType": "Publications / Reports",
       "updateTypeDetail": "Publication / report"
-    },
-    {
-      "id": "02ac4a670639ba2a",
-      "title": "EBA, EIOPA and ESMA propose amendments to bilateral margin requirements",
-      "summary": "The European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) today published a final report on draft Regulatory Technical Standards (RTS), proposing to simplify the bilateral margin requirements of the European Commission’s Delegated Regulation (EU) 2016/2251. Pagination First page Previous page Page 1 Page 2 <li class=\"pager__item pager__item--numbe",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-propose-amendments-bilateral-margin-requirements",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-propose-amendments-bilateral-margin-requirements",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": "2026-08-03T00:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "supervisory",
-        "final report",
-        "regulatory technical standards",
-        "rts"
-      ],
-      "topicMatches": [
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervisory",
-            "final report",
-            "regulatory technical standards",
-            "rts"
-          ]
-        }
-      ],
-      "updateType": "Rules / Standards / Guidance",
-      "updateTypeDetail": "Rule / standard / guidance"
     },
     {
       "id": "f0d7b7df808d7459",
@@ -21295,7 +21339,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21319,7 +21363,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21343,7 +21387,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21367,7 +21411,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21391,7 +21435,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21415,7 +21459,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21439,7 +21483,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21463,7 +21507,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21487,7 +21531,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21511,7 +21555,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21535,7 +21579,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21559,7 +21603,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21583,7 +21627,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21607,7 +21651,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-22T13:36:44.289Z",
+      "publishedAt": "2026-12-22T22:48:30.834Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
