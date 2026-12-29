@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:31:51.979Z",
+  "generatedAt": "2026-12-29T14:39:49.888Z",
   "totalPublications": 491,
   "sourceCount": 34,
   "successfulSources": 34,
@@ -452,7 +452,7 @@
   "topicSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 252
+      "count": 253
     },
     {
       "topic": "Basel / BCBS",
@@ -499,16 +499,16 @@
       "count": 18
     },
     {
+      "topic": "Liquidity",
+      "count": 14
+    },
+    {
       "topic": "Recovery / Resolution",
       "count": 14
     },
     {
-      "topic": "Liquidity",
-      "count": 13
-    },
-    {
       "topic": "AI",
-      "count": 8
+      "count": 7
     },
     {
       "topic": "Market Risk",
@@ -526,7 +526,7 @@
   "topicsSummary": [
     {
       "topic": "Supervision / Enforcement",
-      "count": 252
+      "count": 253
     },
     {
       "topic": "Basel / BCBS",
@@ -573,16 +573,16 @@
       "count": 18
     },
     {
+      "topic": "Liquidity",
+      "count": 14
+    },
+    {
       "topic": "Recovery / Resolution",
       "count": 14
     },
     {
-      "topic": "Liquidity",
-      "count": 13
-    },
-    {
       "topic": "AI",
-      "count": 8
+      "count": 7
     },
     {
       "topic": "Market Risk",
@@ -607,11 +607,11 @@
       "count": 121
     },
     {
-      "keyword": "its",
-      "count": 100
+      "keyword": "supervisory",
+      "count": 101
     },
     {
-      "keyword": "supervisory",
+      "keyword": "its",
       "count": 100
     },
     {
@@ -664,7 +664,7 @@
     },
     {
       "keyword": "liquidity",
-      "count": 13
+      "count": 14
     },
     {
       "keyword": "stress test",
@@ -899,10 +899,6 @@
       "count": 2
     },
     {
-      "keyword": "neural networks",
-      "count": 2
-    },
-    {
       "keyword": "scenario analysis",
       "count": 2
     },
@@ -916,6 +912,10 @@
     },
     {
       "keyword": "bail-in",
+      "count": 1
+    },
+    {
+      "keyword": "basel 3",
       "count": 1
     }
   ],
@@ -1000,6 +1000,54 @@
     }
   ],
   "publications": [
+    {
+      "id": "3191a334f3d1b9a8",
+      "title": "Deposit stickiness and market power: evidence from the ECB tightening cycle",
+      "summary": "We demonstrate that banks funded by sticky deposits gained market power relative to their peers during the ECB’s 2022 tightening cycle, even as market power declined sector-wide. Using German bank-level supervisory data (2018–2024), we measure market power with the efficiency-adjusted Lerner index and introduce a novel structural measure of deposit stickiness: the share of stable retail deposits under the Liquidity Coverage Ratio framework. Unlike previous measures, which infer stickiness from an endogenous choice to remain inactive, this metric captures structural switching costs.",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-publications",
+      "sourceName": "ECB Publications",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf"
+      ],
+      "topics": [
+        "Liquidity",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "liquidity",
+        "liquidity coverage ratio",
+        "supervisory"
+      ],
+      "topicMatches": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "keywords": [
+            "liquidity",
+            "liquidity coverage ratio"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "supervisory"
+          ]
+        }
+      ],
+      "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "updateType": "Publications / Reports",
+      "updateTypeDetail": "Publication / report"
+    },
     {
       "id": "97b17e9aed74e07e",
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -4971,14 +5019,14 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "4a8fed3bc5a06460",
+      "id": "ae7e06f95e1bd5b1",
       "title": "Financing gaps, investment, and monetary policy transmission: evidence from a new euro-area index",
       "summary": "We develop a new financing-gap index for the euro area that combines firm-level survey responses from the ECB’s Survey on the Access to Finance of Enterprises (SAFE) with financial market information through partial least squares, and use it to study investment and monetary-policy transmission. After validating the index over time, across sectors and firm size classes, and against direct measures of financing obstacles, we show that wider financing gaps are associated with significantly lower future investment. Financing gaps also amplify the transmission of contractionary monetary policy surprises to investment.",
       "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
+      "sourceId": "ecb-working-papers",
+      "sourceName": "ECB Working Papers",
       "institution": "European Central Bank",
       "region": "EU",
       "jurisdiction": "EU",
@@ -4991,9 +5039,9 @@
       "matchedKeywords": [],
       "topicMatches": [],
       "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
+      "updateType": "Working Papers / Research",
+      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "bfef230cdad757b3",
@@ -9942,45 +9990,6 @@
       "sourceFeedUrl": "https://www.ecb.europa.eu/rss/blog.html",
       "updateType": "Speeches / Interviews / Blogs",
       "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
-      "id": "f35ae20aeb553fdd",
-      "title": "Deep-π*: a neural network estimate of trend inflation",
-      "summary": "Most empirical models of trend inflation treat it as a latent random walk driven by unobserved shocks, so they cannot say which economic conditions move it. Deep- π*makes the innovations to the trend a possibly nonlinear function of a large number of macroeconomic indicators, estimated with neural networks, so that Shapley values can be used to attribute every movement of the trend to the indicators behind it. Two complementary loss functions define a current trend, which fits inflation today, and a forward-looking trend, which best predicts inflation over the next year. In US data, employment-related variables were the largest contributors to the post-pandemic rise of the current trend.",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3307~d3d2e0c5e4.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-working-papers",
-      "sourceName": "ECB Working Papers",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-04T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3307~d3d2e0c5e4.en.pdf"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "matchedKeywords": [
-        "neural network",
-        "neural networks"
-      ],
-      "topicMatches": [
-        {
-          "id": "ai",
-          "label": "AI",
-          "keywords": [
-            "neural network",
-            "neural networks"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3307~d3d2e0c5e4.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
-      "updateType": "Working Papers / Research",
-      "updateTypeDetail": "Working paper / research"
     },
     {
       "id": "2b614068879d6b18",
@@ -20565,6 +20574,41 @@
       "updateTypeDetail": "News / announcement"
     },
     {
+      "id": "4c79aaabb8805479",
+      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA. The findings accompany a warning from the FCA that consumers should understand what they're giving AI agents permission to do before letting them act on their behalf, including what financial information or accounts they can access and whether they can take actions without asking again. Unlike AI tools that simply provide information, personal AI agents can also take actions on someone's behalf, such as paying bills or making purchases.",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
+      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
+      "sourceId": "fca-news",
+      "sourceName": "FCA News",
+      "institution": "Financial Conduct Authority",
+      "region": "UK",
+      "jurisdiction": "UK",
+      "sourceType": "rss",
+      "publishedAt": null,
+      "pdfLinks": [],
+      "topics": [
+        "Governance"
+      ],
+      "matchedKeywords": [
+        "conduct"
+      ],
+      "topicMatches": [
+        {
+          "id": "governance",
+          "label": "Governance",
+          "keywords": [
+            "conduct"
+          ]
+        }
+      ],
+      "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
+      "updateType": "News",
+      "updateTypeDetail": "News / announcement"
+    },
+    {
       "id": "cd719133f135959f",
       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the legal challenges, we identified a further data categorisation inconsistency. We do not think it likely that combined they would have a significant impact, if any, on the average compensation individual consumers would have received under the scheme. However, we recognise their impact on the ongoing and heavily contested litigation.",
@@ -20991,41 +21035,6 @@
       "updateTypeDetail": "Rule / standard / guidance"
     },
     {
-      "id": "62d40e550a8bbbd5",
-      "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and the integrity of the market, an interim review by the FCA has found. Motor finance claims firms had, on average, funding facilities 59 times their annual revenue, creating strong incentives to pursue high volumes of claims to generate returns. Complex funding chains, including arrangements involving offshore entities, can obscure where money comes from, who ultimately controls firms and how risks are shared.",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-      "sourcePageUrl": "https://www.fca.org.uk/what-we-publish",
-      "officialSourcePage": "https://www.fca.org.uk/what-we-publish",
-      "sourceId": "fca-news",
-      "sourceName": "FCA News",
-      "institution": "Financial Conduct Authority",
-      "region": "UK",
-      "jurisdiction": "UK",
-      "sourceType": "rss",
-      "publishedAt": null,
-      "pdfLinks": [],
-      "topics": [
-        "Governance"
-      ],
-      "matchedKeywords": [
-        "conduct"
-      ],
-      "topicMatches": [
-        {
-          "id": "governance",
-          "label": "Governance",
-          "keywords": [
-            "conduct"
-          ]
-        }
-      ],
-      "link": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-      "sourceFeedUrl": "https://www.fca.org.uk/news/rss.xml",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
-    },
-    {
       "id": "6e6d9be1cefe4ffa",
       "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
       "summary": "Raymond Fieldhouse has pleaded guilty to laundering around £1.4m in criminal funds from a series of investment frauds, following a prosecution brought by the FCA. Between 2017 and 2018, Mr Fieldhouse opened 6 company bank accounts where money from unsuspecting investors was received, transferred and disguised as part of an international organised crime group operation. More than 100 investors were deceived into transferring money into supposedly legitimate investment opportunities. The schemes were fraudulent and the money was never invested. Many victims lost life-changing amounts of money, including savings set aside for their retirement.",
@@ -21350,7 +21359,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21374,7 +21383,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21398,7 +21407,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21422,7 +21431,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21446,7 +21455,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21470,7 +21479,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21494,7 +21503,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21518,7 +21527,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21542,7 +21551,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21566,7 +21575,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21590,7 +21599,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21614,7 +21623,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21638,7 +21647,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21662,7 +21671,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T01:31:51.979Z",
+      "publishedAt": "2026-12-29T14:39:49.888Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21683,11 +21692,11 @@
     },
     {
       "updateType": "Publications / Reports",
-      "count": 80
+      "count": 79
     },
     {
       "updateType": "News",
-      "count": 67
+      "count": 68
     },
     {
       "updateType": "Working Papers / Research",
