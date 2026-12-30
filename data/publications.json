@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:11:39.131Z",
-  "totalPublications": 490,
+  "generatedAt": "2026-12-30T13:44:49.348Z",
+  "totalPublications": 489,
   "sourceCount": 34,
   "successfulSources": 34,
   "warningSources": 0,
@@ -338,7 +338,7 @@
       "region": "EU",
       "status": "success",
       "parserMode": "fallback-parser",
-      "itemCount": 11,
+      "itemCount": 10,
       "url": "https://www.ecb.europa.eu/rss/wppub.html",
       "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
       "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
@@ -456,7 +456,7 @@
     },
     {
       "topic": "Basel / BCBS",
-      "count": 130
+      "count": 129
     },
     {
       "topic": "Governance",
@@ -480,7 +480,7 @@
     },
     {
       "topic": "Credit Risk",
-      "count": 27
+      "count": 26
     },
     {
       "topic": "Payments / Open Finance",
@@ -488,7 +488,7 @@
     },
     {
       "topic": "Crypto / Digital Assets",
-      "count": 24
+      "count": 23
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -500,19 +500,19 @@
     },
     {
       "topic": "Liquidity",
-      "count": 14
+      "count": 15
     },
     {
       "topic": "Recovery / Resolution",
       "count": 14
     },
     {
-      "topic": "AI",
+      "topic": "Market Risk",
       "count": 7
     },
     {
-      "topic": "Market Risk",
-      "count": 7
+      "topic": "AI",
+      "count": 6
     },
     {
       "topic": "Model Risk",
@@ -530,7 +530,7 @@
     },
     {
       "topic": "Basel / BCBS",
-      "count": 130
+      "count": 129
     },
     {
       "topic": "Governance",
@@ -554,7 +554,7 @@
     },
     {
       "topic": "Credit Risk",
-      "count": 27
+      "count": 26
     },
     {
       "topic": "Payments / Open Finance",
@@ -562,7 +562,7 @@
     },
     {
       "topic": "Crypto / Digital Assets",
-      "count": 24
+      "count": 23
     },
     {
       "topic": "DORA / Operational Resilience",
@@ -574,19 +574,19 @@
     },
     {
       "topic": "Liquidity",
-      "count": 14
+      "count": 15
     },
     {
       "topic": "Recovery / Resolution",
       "count": 14
     },
     {
-      "topic": "AI",
+      "topic": "Market Risk",
       "count": 7
     },
     {
-      "topic": "Market Risk",
-      "count": 7
+      "topic": "AI",
+      "count": 6
     },
     {
       "topic": "Model Risk",
@@ -600,18 +600,18 @@
   "keywordCloud": [
     {
       "keyword": "supervision",
-      "count": 128
+      "count": 127
     },
     {
       "keyword": "banking supervision",
-      "count": 121
-    },
-    {
-      "keyword": "supervisory",
-      "count": 101
+      "count": 120
     },
     {
       "keyword": "its",
+      "count": 101
+    },
+    {
+      "keyword": "supervisory",
       "count": 100
     },
     {
@@ -648,7 +648,7 @@
     },
     {
       "keyword": "credit risk",
-      "count": 21
+      "count": 20
     },
     {
       "keyword": "payments",
@@ -659,11 +659,11 @@
       "count": 16
     },
     {
-      "keyword": "capital requirements",
-      "count": 14
+      "keyword": "liquidity",
+      "count": 15
     },
     {
-      "keyword": "liquidity",
+      "keyword": "capital requirements",
       "count": 14
     },
     {
@@ -691,12 +691,12 @@
       "count": 9
     },
     {
-      "keyword": "digital euro",
+      "keyword": "disclosure",
       "count": 9
     },
     {
-      "keyword": "disclosure",
-      "count": 9
+      "keyword": "digital euro",
+      "count": 8
     },
     {
       "keyword": "fraud",
@@ -887,10 +887,6 @@
       "count": 2
     },
     {
-      "keyword": "llm",
-      "count": 2
-    },
-    {
       "keyword": "market risk",
       "count": 2
     },
@@ -917,12 +913,16 @@
     {
       "keyword": "basel 3",
       "count": 1
+    },
+    {
+      "keyword": "beneficial ownership",
+      "count": 1
     }
   ],
   "regionSummary": [
     {
       "region": "EU",
-      "count": 278
+      "count": 277
     },
     {
       "region": "UK",
@@ -948,7 +948,7 @@
     },
     {
       "institution": "European Central Bank",
-      "count": 87
+      "count": 86
     },
     {
       "institution": "European Banking Authority",
@@ -1000,6 +1000,129 @@
     }
   ],
   "publications": [
+    {
+      "id": "7ad6c7cab3a93ca4",
+      "title": "The EBA consults on revised technical standards for the reclassification of investment firms as credit institutions",
+      "summary": "The European Banking Authority (EBA) today launched a consultation on three draft Regulatory Technical Standards (RTS) on the reclassification of investment firms as credit institutions, when they exceed the EUR 30 billion total assets threshold. The proposals clarify how total assets should be calculated against this threshold, how investment firms should report this information to competent authorities, and the conditions under which competent authorities can decide to grant a waiver. The revised RTS reflect the 2024 amendments to the Capital Requirements Directive (CRD) and contribute to a more proportionate and risk-based application of the framework for investment firms.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-revised-technical-standards-reclassification-investment-firms-credit-institutions",
+      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-revised-technical-standards-reclassification-investment-firms-credit-institutions",
+      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
+      "sourceId": "eba-press-releases",
+      "sourceName": "EBA Press Releases",
+      "institution": "European Banking Authority",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "html-list",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "pdfLinks": [
+        "https://www.eba.europa.eu/sites/default/files/2026-08/faa39dd8-20fe-4149-9125-f6a33b68babd/Consultation%20Paper%20on%20draft%20RTS%20on%20reclassification%20of%20IFs%20as%20credit%20institutions.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-08/1fecb739-0e34-4d18-9cdb-63eb267c4aaf/RTS%20on%20threshold%20monitoring%20-%20Annex%201%20-%20Templates.pdf",
+        "https://www.eba.europa.eu/sites/default/files/2026-08/15d19dc3-291c-4549-930c-2dce08f17517/RTS%20on%20threshold%20monitoring%20-%20Annex%202%20-%20Instructions%20updated%20to%20reflect%20CRD6%20update.pdf"
+      ],
+      "topics": [
+        "Capital Requirements",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "capital requirements",
+        "crd",
+        "regulatory technical standards",
+        "rts"
+      ],
+      "topicMatches": [
+        {
+          "id": "capital-requirements",
+          "label": "Capital Requirements",
+          "keywords": [
+            "capital requirements",
+            "crd"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "regulatory technical standards",
+            "rts"
+          ]
+        }
+      ],
+      "updateType": "Consultations",
+      "updateTypeDetail": "Consultation / discussion paper"
+    },
+    {
+      "id": "b2eb4ec5d55375f0",
+      "title": "Ample reserves for whom? The role of foreign banks in U. S. Monetary policy implementation",
+      "summary": "This paper shows how foreign banks’ reserve demand constrains the Federal Reserve’s balance-sheet normalization under its ample-reserves framework. Despite their modest share of U. S. banking activity, foreign banks have at times held more reserves at the Fed than domestic banks combined. Using reserve-supply shocks, we uncover an asymmetry in reserve adjustment: foreign banks absorb substantial reserve inflows during quantitative easing (QE) but do not release reserves symmetrically during quantitative tightening (QT), shifting adjustment towarddomestic banks. We find that reserves at the Fed provide liquidity insurance for foreign banks’ global dollar lending.",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-publications",
+      "sourceName": "ECB Publications",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf"
+      ],
+      "topics": [
+        "Liquidity",
+        "Supervision / Enforcement"
+      ],
+      "matchedKeywords": [
+        "liquidity",
+        "its"
+      ],
+      "topicMatches": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "keywords": [
+            "liquidity"
+          ]
+        },
+        {
+          "id": "supervision-enforcement",
+          "label": "Supervision / Enforcement",
+          "keywords": [
+            "its"
+          ]
+        }
+      ],
+      "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
+      "updateType": "Rules / Standards / Guidance",
+      "updateTypeDetail": "Rule / standard / guidance"
+    },
+    {
+      "id": "47d1fcd251e92126",
+      "title": "Monetary developments in the euro area: November 2026",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "sourceId": "ecb-statistical-press-releases",
+      "sourceName": "ECB Statistical Press Releases",
+      "institution": "European Central Bank",
+      "region": "EU",
+      "jurisdiction": "EU",
+      "sourceType": "rss",
+      "publishedAt": "2026-12-30T09:00:00.000Z",
+      "pdfLinks": [
+        "https://www.ecb.europa.eu/press/pdf/md/ecb.md2611_annex~b0f2b9806b.en.pdf"
+      ],
+      "topics": [],
+      "matchedKeywords": [],
+      "topicMatches": [],
+      "link": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/statpress.html",
+      "updateType": "Statistics / Data",
+      "updateTypeDetail": "Statistics / data"
+    },
     {
       "id": "ba3a34c03af48477",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -5014,43 +5137,6 @@
       "sourceFeedUrl": "https://www.bankingsupervision.europa.eu/rss/press.html",
       "updateType": "Speeches / Interviews / Blogs",
       "updateTypeDetail": "Speech / interview / blog"
-    },
-    {
-      "id": "51ff5d3d80398c5a",
-      "title": "Letter from Piero Cipollone to Aurore Lalucq, ECON Chair, on the first progress report on the current phase of the digital euro project",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261209_Lalucq~43152009db.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-publications",
-      "sourceName": "ECB Publications",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261209_Lalucq~43152009db.en.pdf"
-      ],
-      "topics": [
-        "Crypto / Digital Assets"
-      ],
-      "matchedKeywords": [
-        "digital euro"
-      ],
-      "topicMatches": [
-        {
-          "id": "crypto-digital-assets",
-          "label": "Crypto / Digital Assets",
-          "keywords": [
-            "digital euro"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261209_Lalucq~43152009db.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/pub.html",
-      "updateType": "Publications / Reports",
-      "updateTypeDetail": "Publication / report"
     },
     {
       "id": "ae7e06f95e1bd5b1",
@@ -9472,74 +9558,6 @@
       "updateTypeDetail": "Publication / report"
     },
     {
-      "id": "03ace84b96a12e82",
-      "title": "Unlocking supervisory effectiveness in credit risk: insights from the ECB’s supervisory findings and measures",
-      "summary": "This paper provides an assessment of supervisory effectiveness in credit risk using confidential data from ECB Banking Supervision. The analysis covers 8,106 supervisory measures issued and closed between 2016 and 2025. A central contribution is the construction of a measure level indicator of supervisory effectiveness based on large language model (LLM) analysis of supervisory narratives and closure justifications. The indicator captures whether supervisory measures resulted in full remediation of the underlying deficiencies. Using logistic and duration models, we examine the characteristics of findings, measures, and banks associated with remediation outcomes and remediation speed.",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3308~a6e82e37aa.en.pdf",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-working-papers",
-      "sourceName": "ECB Working Papers",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-11-09T10:00:00.000Z",
-      "pdfLinks": [
-        "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3308~a6e82e37aa.en.pdf"
-      ],
-      "topics": [
-        "AI",
-        "Basel / BCBS",
-        "Credit Risk",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "large language model",
-        "llm",
-        "banking supervision",
-        "credit risk",
-        "supervision",
-        "supervisory"
-      ],
-      "topicMatches": [
-        {
-          "id": "ai",
-          "label": "AI",
-          "keywords": [
-            "large language model",
-            "llm"
-          ]
-        },
-        {
-          "id": "basel-framework",
-          "label": "Basel / BCBS",
-          "keywords": [
-            "banking supervision"
-          ]
-        },
-        {
-          "id": "credit-risk",
-          "label": "Credit Risk",
-          "keywords": [
-            "credit risk"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "supervision",
-            "supervisory"
-          ]
-        }
-      ],
-      "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3308~a6e82e37aa.en.pdf",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/wppub.html",
-      "updateType": "Working Papers / Research",
-      "updateTypeDetail": "Working paper / research"
-    },
-    {
       "id": "f3c272d35760da22",
       "title": "The EBA publishes consumer factsheet on white-labelled financial products and services",
       "summary": "The European Banking Authority (EBA) published today a factsheet to help consumers identify when a banking or payment product or service is white labelled, i.e. marketed under one brand but provided by another company. As consumers increasingly access financial products and services through online platforms, retailers and other non-financial brands, it may be sometimes unclear which company is responsible for providing the product or service. Understanding this distinction can help consumers make informed decisions, know who they are dealing with and reduce risks. For this reason, the factsheet also guides consumers on the key things to know and check before getting that product or service.",
@@ -11619,29 +11637,6 @@
       "sourceFeedUrl": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
       "updateType": "Consultations",
       "updateTypeDetail": "Consultation / discussion paper"
-    },
-    {
-      "id": "3cb9d0abb5e59bc6",
-      "title": "Monetary developments in the euro area: August 2026",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2608~406f8d243d.en.html",
-      "sourcePageUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "officialSourcePage": "https://www.ecb.europa.eu/home/html/rss.en.html",
-      "sourceId": "ecb-statistical-press-releases",
-      "sourceName": "ECB Statistical Press Releases",
-      "institution": "European Central Bank",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "rss",
-      "publishedAt": "2026-09-25T08:00:00.000Z",
-      "pdfLinks": [],
-      "topics": [],
-      "matchedKeywords": [],
-      "topicMatches": [],
-      "link": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2608~406f8d243d.en.html",
-      "sourceFeedUrl": "https://www.ecb.europa.eu/rss/statpress.html",
-      "updateType": "Statistics / Data",
-      "updateTypeDetail": "Statistics / data"
     },
     {
       "id": "e2346809aa57dd3b",
@@ -21147,60 +21142,6 @@
       "dateCorrectionReason": "Future date removed because it was likely an effective/application date, not a publication date."
     },
     {
-      "id": "7ad6c7cab3a93ca4",
-      "title": "The EBA consults on revised technical standards for the reclassification of investment firms as credit institutions",
-      "summary": "The European Banking Authority (EBA) today launched a consultation on three draft Regulatory Technical Standards (RTS) on the reclassification of investment firms as credit institutions, when they exceed the EUR 30 billion total assets threshold. The proposals clarify how total assets should be calculated against this threshold, how investment firms should report this information to competent authorities, and the conditions under which competent authorities can decide to grant a waiver. The revised RTS reflect the 2024 amendments to the Capital Requirements Directive (CRD) and contribute to a more proportionate and risk-based application of the framework for investment firms.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-revised-technical-standards-reclassification-investment-firms-credit-institutions",
-      "link": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-revised-technical-standards-reclassification-investment-firms-credit-institutions",
-      "sourcePageUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "officialSourcePage": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceFeedUrl": "https://www.eba.europa.eu/publications-and-media/press-releases",
-      "sourceId": "eba-press-releases",
-      "sourceName": "EBA Press Releases",
-      "institution": "European Banking Authority",
-      "region": "EU",
-      "jurisdiction": "EU",
-      "sourceType": "html-list",
-      "publishedAt": null,
-      "pdfLinks": [
-        "https://www.eba.europa.eu/sites/default/files/2026-08/faa39dd8-20fe-4149-9125-f6a33b68babd/Consultation%20Paper%20on%20draft%20RTS%20on%20reclassification%20of%20IFs%20as%20credit%20institutions.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-08/1fecb739-0e34-4d18-9cdb-63eb267c4aaf/RTS%20on%20threshold%20monitoring%20-%20Annex%201%20-%20Templates.pdf",
-        "https://www.eba.europa.eu/sites/default/files/2026-08/15d19dc3-291c-4549-930c-2dce08f17517/RTS%20on%20threshold%20monitoring%20-%20Annex%202%20-%20Instructions%20updated%20to%20reflect%20CRD6%20update.pdf"
-      ],
-      "topics": [
-        "Capital Requirements",
-        "Supervision / Enforcement"
-      ],
-      "matchedKeywords": [
-        "capital requirements",
-        "crd",
-        "regulatory technical standards",
-        "rts"
-      ],
-      "topicMatches": [
-        {
-          "id": "capital-requirements",
-          "label": "Capital Requirements",
-          "keywords": [
-            "capital requirements",
-            "crd"
-          ]
-        },
-        {
-          "id": "supervision-enforcement",
-          "label": "Supervision / Enforcement",
-          "keywords": [
-            "regulatory technical standards",
-            "rts"
-          ]
-        }
-      ],
-      "updateType": "Consultations",
-      "updateTypeDetail": "Consultation / discussion paper",
-      "originalPublishedAt": "2026-12-31T00:00:00.000Z",
-      "dateCorrectionReason": "Future date removed because it was likely an effective/application date, not a publication date."
-    },
-    {
       "id": "2bbd85688ff4cbfb",
       "title": "The EBA proposes targeted simplifications to EU remuneration rules",
       "summary": "The European Banking Authority (EBA) today published its final Report on simplification in the area of remuneration, which it has submitted to the European Commission. The Report sets out measures to reduce regulatory complexity and compliance costs for institutions while keeping remuneration practices sound and aligned with long-term risk. 17 DECEMBER 2026 The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk.",
@@ -21323,7 +21264,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "rss",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21347,7 +21288,7 @@
       "region": "Cyprus",
       "jurisdiction": "Cyprus",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21371,7 +21312,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21395,7 +21336,7 @@
       "region": "EU",
       "jurisdiction": "EU",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21419,7 +21360,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21443,7 +21384,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21467,7 +21408,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21491,7 +21432,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21515,7 +21456,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21539,7 +21480,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21563,7 +21504,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21587,7 +21528,7 @@
       "region": "UK",
       "jurisdiction": "UK",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21611,7 +21552,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21635,7 +21576,7 @@
       "region": "Global",
       "jurisdiction": "Global",
       "sourceType": "html-list",
-      "publishedAt": "2026-12-29T23:11:39.131Z",
+      "publishedAt": "2026-12-30T13:44:49.348Z",
       "pdfLinks": [],
       "topics": [],
       "matchedKeywords": [],
@@ -21647,16 +21588,16 @@
   ],
   "updateTypeSummary": [
     {
+      "updateType": "Rules / Standards / Guidance",
+      "count": 116
+    },
+    {
       "updateType": "Speeches / Interviews / Blogs",
       "count": 116
     },
     {
-      "updateType": "Rules / Standards / Guidance",
-      "count": 115
-    },
-    {
       "updateType": "Publications / Reports",
-      "count": 79
+      "count": 78
     },
     {
       "updateType": "News",
@@ -21664,7 +21605,7 @@
     },
     {
       "updateType": "Working Papers / Research",
-      "count": 36
+      "count": 35
     },
     {
       "updateType": "Consultations",
